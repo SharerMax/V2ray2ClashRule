@@ -62,6 +62,7 @@ payload:
   - DOMAIN-SUFFIX,alibabacloud.com.my
   - DOMAIN-SUFFIX,alibabacloud.com.sg
   - DOMAIN-SUFFIX,alibabacloud.com.tw
+  - DOMAIN-SUFFIX,alibabacloudsso.com
   - DOMAIN-SUFFIX,alicloud.com
   - DOMAIN-SUFFIX,esp32.com
   - DOMAIN-SUFFIX,esp8266.com

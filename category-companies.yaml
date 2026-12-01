@@ -431,7 +431,6 @@ payload:
   - DOMAIN,tv.applemusic.com
   - DOMAIN,uts-api.itunes.apple.com
   - DOMAIN,beatselectronicsllc.tt.omtrdc.net
-  - DOMAIN,www-cdn.icloud.com.akadns.net
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
   - DOMAIN,aod-ssl.itunes.apple.com
@@ -480,9 +479,6 @@ payload:
   - DOMAIN,itunes.apple.com
   - DOMAIN,itunesconnect.apple.com
   - DOMAIN,osxapps.itunes.g.aaplimg.com
-  - DOMAIN,apple.com.akadns.net
-  - DOMAIN,configuration-lb.ls-apple.com.akadns.net
-  - DOMAIN,push-apple.com.akadns.net
   - DOMAIN,amp-api-edge.apps.apple.com
   - DOMAIN,amp-api-search-edge.apps.apple.com
   - DOMAIN,amp-api.apps.apple.com
@@ -1136,6 +1132,7 @@ payload:
   - DOMAIN-SUFFIX,alibabacloud.com.my
   - DOMAIN-SUFFIX,alibabacloud.com.sg
   - DOMAIN-SUFFIX,alibabacloud.com.tw
+  - DOMAIN-SUFFIX,alibabacloudsso.com
   - DOMAIN-SUFFIX,alicloud.com
   - DOMAIN-SUFFIX,android
   - DOMAIN-SUFFIX,android.com
@@ -3016,6 +3013,8 @@ payload:
   - DOMAIN-SUFFIX,myicloud.net
   - DOMAIN-SUFFIX,mylcloud.net
   - DOMAIN-SUFFIX,wwwicloud.com
+  - DOMAIN-SUFFIX,icloud.com.akadns.net
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
   - DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
   - DOMAIN-SUFFIX,12diasderegalosdeitunes.co
@@ -3747,7 +3746,14 @@ payload:
   - DOMAIN-SUFFIX,xn--kput3imi374g.xn--hxt814e
   - DOMAIN-SUFFIX,xn--ohq11k7pl25iyo8a.cn
   - DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
+  - DOMAIN-SUFFIX,apple-support.akadns.net
+  - DOMAIN-SUFFIX,apple.com.akadns.net
+  - DOMAIN-SUFFIX,apple.com.edgekey.net
+  - DOMAIN-SUFFIX,cdn-apple.com.akadns.net
   - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,ls-apple.com.akadns.net
+  - DOMAIN-SUFFIX,origin-apple.com.akadns.net
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net
   - DOMAIN-SUFFIX,captive.apple.com
   - DOMAIN-SUFFIX,advertising.apple.com
   - DOMAIN-SUFFIX,api-adservices.apple.com

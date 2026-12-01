@@ -90,8 +90,12 @@ payload:
   - DOMAIN-SUFFIX,hailuoai.com
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com
+  - DOMAIN-SUFFIX,chatterfly.cn
+  - DOMAIN-SUFFIX,chatterfly.tencent.com
+  - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,codebuddy.cn
   - DOMAIN-SUFFIX,workbuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,hunyuan.tencent.com
   - DOMAIN-SUFFIX,yuanbao.tencent.com
   - DOMAIN-SUFFIX,yuanqi.tencent.com
