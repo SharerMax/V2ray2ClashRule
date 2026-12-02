@@ -31,6 +31,8 @@ payload:
   - DOMAIN-SUFFIX,mmarket.com
   - DOMAIN-SUFFIX,mmarket6.com
   - DOMAIN-SUFFIX,komect.com
+  - DOMAIN-SUFFIX,cmecloud.cn
+  - DOMAIN-SUFFIX,ecpan.cn
   - DOMAIN-SUFFIX,chinamobiledevice.com
   - DOMAIN-SUFFIX,cmdcxls.com
   - DOMAIN-SUFFIX,cxzx10086.cn

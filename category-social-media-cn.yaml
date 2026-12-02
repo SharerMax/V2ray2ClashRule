@@ -13,6 +13,7 @@ payload:
   - DOMAIN-SUFFIX,hupu.com
   - DOMAIN-SUFFIX,hupucdn.com
   - DOMAIN-SUFFIX,shihuo.cn
+  - DOMAIN-SUFFIX,shihuocdn.cn
   - DOMAIN-SUFFIX,ivwen.com
   - DOMAIN-SUFFIX,meipian.cn
   - DOMAIN-SUFFIX,meipian.me
@@ -90,6 +91,7 @@ payload:
   - DOMAIN-SUFFIX,tieba.baidu.com
   - DOMAIN-SUFFIX,tieba.com
   - DOMAIN-SUFFIX,baihe.com
+  - DOMAIN-SUFFIX,vipbaihe.com
   - DOMAIN-SUFFIX,dandan818.com
   - DOMAIN-SUFFIX,dandanvoice.com
   - DOMAIN-SUFFIX,duoduo.link
@@ -103,6 +105,7 @@ payload:
   - DOMAIN-SUFFIX,xiaochuankeji.cn
   - DOMAIN-SUFFIX,zuiyou.tv
   - DOMAIN-SUFFIX,jiayuan.com
+  - DOMAIN-SUFFIX,jyimg.com
   - DOMAIN-SUFFIX,maimai.cn
   - DOMAIN-SUFFIX,taou.com
   - DOMAIN-SUFFIX,qianliaowang.com

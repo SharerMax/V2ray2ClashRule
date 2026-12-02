@@ -242,9 +242,11 @@ payload:
   - DOMAIN-SUFFIX,xindong.com
   - DOMAIN-SUFFIX,dobest.com
   - DOMAIN-SUFFIX,langrenclub.com
+  - DOMAIN-SUFFIX,sanguosha.cn
   - DOMAIN-SUFFIX,sanguosha.com
   - DOMAIN-SUFFIX,xhlsgs.com
   - DOMAIN-SUFFIX,xinwuji.com
+  - DOMAIN-SUFFIX,yokagames.com
   - DOMAIN-SUFFIX,yokaverse.com
   - DOMAIN-SUFFIX,zhuoyou.com
   - DOMAIN-SUFFIX,37.com
@@ -269,12 +271,18 @@ payload:
   - DOMAIN-SUFFIX,happyelements.com
   - DOMAIN-SUFFIX,leyuansu.com
   - DOMAIN-SUFFIX,heavenlywind.cc
+  - DOMAIN-SUFFIX,123u.com
+  - DOMAIN-SUFFIX,huanle.com
+  - DOMAIN-SUFFIX,juwan.com
+  - DOMAIN-SUFFIX,ku25.com
   - DOMAIN-SUFFIX,laohu.com
   - DOMAIN-SUFFIX,wanmei.com
   - DOMAIN-SUFFIX,wmsj.cn
   - DOMAIN-SUFFIX,wmupd.com
+  - DOMAIN-SUFFIX,lezi.com
   - DOMAIN-SUFFIX,ledu.com
   - DOMAIN-SUFFIX,longtugame.com
+  - DOMAIN-SUFFIX,lovengame.com
   - DOMAIN-SUFFIX,morefreegame.com
   - DOMAIN-SUFFIX,nalrer.cn
   - DOMAIN-SUFFIX,tuyoo.com
@@ -283,6 +291,7 @@ payload:
   - DOMAIN-SUFFIX,papegames.cn
   - DOMAIN-SUFFIX,papegames.com
   - DOMAIN-SUFFIX,phira.cn
+  - DOMAIN-SUFFIX,ruyi.cn
   - DOMAIN-SUFFIX,sdo.com
   - DOMAIN-SUFFIX,shengqugames.com
   - DOMAIN-SUFFIX,zjshulong.com
@@ -296,9 +305,13 @@ payload:
   - DOMAIN-SUFFIX,tgk-wcaime.wahlap.com
   - DOMAIN-SUFFIX,maimai.wahlap.com
   - DOMAIN-SUFFIX,chunithm.wahlap.com
+  - DOMAIN-SUFFIX,7road.com
+  - DOMAIN-SUFFIX,wan.com
   - DOMAIN-SUFFIX,winegame.net
   - DOMAIN-SUFFIX,wo1wan.com
   - DOMAIN-SUFFIX,ycgame.com
   - DOMAIN-SUFFIX,yjwujian.cn
   - DOMAIN-SUFFIX,yysls.cn
+  - DOMAIN-SUFFIX,zt-g.com
+  - DOMAIN-SUFFIX,ztgame.com
   - DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$

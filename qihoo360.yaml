@@ -36,6 +36,7 @@ payload:
   - DOMAIN-SUFFIX,360-jr.com
   - DOMAIN-SUFFIX,360chou.com
   - DOMAIN-SUFFIX,360daikuan.com
+  - DOMAIN-SUFFIX,360dlcdn.com
   - DOMAIN-SUFFIX,360huzhubao.com
   - DOMAIN-SUFFIX,360jie.com
   - DOMAIN-SUFFIX,360jinrong.net
@@ -61,6 +62,7 @@ payload:
   - DOMAIN-SUFFIX,anquanke.com
   - DOMAIN-SUFFIX,appjiagu.com
   - DOMAIN-SUFFIX,baomitu.com
+  - DOMAIN-SUFFIX,dhrest.com
   - DOMAIN-SUFFIX,dhsvc.cn
   - DOMAIN-SUFFIX,haoso.com
   - DOMAIN-SUFFIX,haosou.com
@@ -97,9 +99,12 @@ payload:
   - DOMAIN-SUFFIX,wukongsafe.cn
   - DOMAIN-SUFFIX,xiaoluyouxuan.com
   - DOMAIN-SUFFIX,xiaoluzhidian.com
-  - DOMAIN-SUFFIX,xjietiao.com
   - DOMAIN-SUFFIX,youhua.com
   - DOMAIN-SUFFIX,yunpan.cn
+  - DOMAIN-SUFFIX,360shuke.com
+  - DOMAIN-SUFFIX,qifu.com
+  - DOMAIN-SUFFIX,qifu.tech
+  - DOMAIN-SUFFIX,xjietiao.com
   - DOMAIN-SUFFIX,beifangsl.cn
   - DOMAIN-SUFFIX,zhaomi.cn
   - DOMAIN-SUFFIX,zhaomishijie.com
