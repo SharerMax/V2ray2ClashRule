@@ -2636,6 +2636,7 @@ payload:
   - DOMAIN-SUFFIX,dulupay.com
   - DOMAIN-SUFFIX,heepay.com
   - DOMAIN-SUFFIX,helipay.com
+  - DOMAIN-SUFFIX,hmhpay.com
   - DOMAIN-SUFFIX,hnapay.com
   - DOMAIN-SUFFIX,hsqh.net
   - DOMAIN-SUFFIX,iboxpay.com
@@ -3615,6 +3616,7 @@ payload:
   - DOMAIN-SUFFIX,12377.cn
   - DOMAIN-SUFFIX,gov.cn
   - DOMAIN-SUFFIX,mil.cn
+  - DOMAIN-SUFFIX,96225.com
   - DOMAIN-SUFFIX,acftu.org
   - DOMAIN-SUFFIX,bigdatacq.com
   - DOMAIN-SUFFIX,cgigc.com.cn
@@ -3680,22 +3682,44 @@ payload:
   - DOMAIN-SUFFIX,urumqi-air.com
   - DOMAIN-SUFFIX,xiamenair.com
   - DOMAIN-SUFFIX,bjsubway.com
+  - DOMAIN-SUFFIX,fmetro.net
+  - DOMAIN-SUFFIX,fzmtr.com
   - DOMAIN-SUFFIX,gzmtr.cc
   - DOMAIN-SUFFIX,gzmtr.cn
   - DOMAIN-SUFFIX,gzmtr.com
   - DOMAIN-SUFFIX,gzmtrticket.com
   - DOMAIN-SUFFIX,yoyoticket.com
+  - DOMAIN-SUFFIX,hzmetro.cn
+  - DOMAIN-SUFFIX,hzmetro.com
+  - DOMAIN-SUFFIX,hzmetro.com.cn
+  - DOMAIN-SUFFIX,hzmetro.net
+  - DOMAIN-SUFFIX,xn--ces58mzziik1c.com
+  - DOMAIN-SUFFIX,i-amtr.com
+  - DOMAIN-SUFFIX,xmgdjt.com.cn
+  - DOMAIN-SUFFIX,xmgdjt.net
+  - DOMAIN-SUFFIX,xmgdjt.net.cn
+  - DOMAIN-SUFFIX,mtr.bj.cn
+  - DOMAIN-SUFFIX,mtrsz.com.cn
   - DOMAIN-SUFFIX,shmetro.com
   - DOMAIN-SUFFIX,shenzhenmc.com
   - DOMAIN-SUFFIX,szmc.net
+  - DOMAIN-SUFFIX,szlhtram.com
   - DOMAIN-SUFFIX,bmac.com.cn
   - DOMAIN-SUFFIX,cqtk.com.cn
+  - DOMAIN-SUFFIX,cyctapp.cn
+  - DOMAIN-SUFFIX,cyctapp.com
+  - DOMAIN-SUFFIX,gzyct.com
+  - DOMAIN-SUFFIX,gzyctyxgs.cn
+  - DOMAIN-SUFFIX,yangct.cn
+  - DOMAIN-SUFFIX,dongguantong.com.cn
   - DOMAIN-SUFFIX,gdpass.com
   - DOMAIN-SUFFIX,lingnanpass.com
   - DOMAIN-SUFFIX,ruubypay.com
   - DOMAIN-SUFFIX,sctcd.com
+  - DOMAIN-SUFFIX,shanghaipass.com.cn
   - DOMAIN-SUFFIX,sptcc.com
   - DOMAIN-SUFFIX,shenzhentong.com
+  - DOMAIN-SUFFIX,xmecard.com
   - DOMAIN-SUFFIX,cttic.cn
   - DOMAIN-SUFFIX,nfcos.cn
   - DOMAIN-SUFFIX,snowballtech.com
@@ -7018,7 +7042,6 @@ payload:
   - DOMAIN-SUFFIX,yiwanzhushou.com
   - DOMAIN-SUFFIX,anquan
   - DOMAIN-SUFFIX,shouji
-  - DOMAIN-SUFFIX,xihuan
   - DOMAIN-SUFFIX,yun
   - DOMAIN-SUFFIX,360.cn
   - DOMAIN-SUFFIX,360.com

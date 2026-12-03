@@ -298,14 +298,11 @@ payload:
   - DOMAIN-SUFFIX,gap
   - DOMAIN-SUFFIX,gucci
   - DOMAIN-SUFFIX,hermes
-  - DOMAIN-SUFFIX,lancaster
-  - DOMAIN-SUFFIX,lipsy
   - DOMAIN-SUFFIX,mango
   - DOMAIN-SUFFIX,nextdirect
   - DOMAIN-SUFFIX,next
   - DOMAIN-SUFFIX,nike
   - DOMAIN-SUFFIX,omega
-  - DOMAIN-SUFFIX,redstone
   - DOMAIN-SUFFIX,swatch
   - DOMAIN-SUFFIX,africa
   - DOMAIN-SUFFIX,capetown
@@ -340,7 +337,6 @@ payload:
   - DOMAIN-SUFFIX,gal
   - DOMAIN-SUFFIX,gent
   - DOMAIN-SUFFIX,hamburg
-  - DOMAIN-SUFFIX,helsinki
   - DOMAIN-SUFFIX,irish
   - DOMAIN-SUFFIX,ist
   - DOMAIN-SUFFIX,istanbul
@@ -375,7 +371,6 @@ payload:
   - DOMAIN-SUFFIX,aetna
   - DOMAIN-SUFFIX,bms
   - DOMAIN-SUFFIX,boehringer
-  - DOMAIN-SUFFIX,dabur
   - DOMAIN-SUFFIX,fresenius
   - DOMAIN-SUFFIX,jnj
   - DOMAIN-SUFFIX,sanofi
@@ -537,12 +532,10 @@ payload:
   - DOMAIN-SUFFIX,xn--mgb2ddes
   - DOMAIN-SUFFIX,aaa
   - DOMAIN-SUFFIX,audi
-  - DOMAIN-SUFFIX,bentley
   - DOMAIN-SUFFIX,bmw
   - DOMAIN-SUFFIX,bridgestone
   - DOMAIN-SUFFIX,case
   - DOMAIN-SUFFIX,datsun
-  - DOMAIN-SUFFIX,dunlop
   - DOMAIN-SUFFIX,ferrari
   - DOMAIN-SUFFIX,firestone
   - DOMAIN-SUFFIX,ford
@@ -625,7 +618,6 @@ payload:
   - DOMAIN-SUFFIX,pictet
   - DOMAIN-SUFFIX,pnc
   - DOMAIN-SUFFIX,pohl
-  - DOMAIN-SUFFIX,pramerica
   - DOMAIN-SUFFIX,prudential
   - DOMAIN-SUFFIX,pru
   - DOMAIN-SUFFIX,pwc
@@ -638,7 +630,6 @@ payload:
   - DOMAIN-SUFFIX,ubs
   - DOMAIN-SUFFIX,vanguard
   - DOMAIN-SUFFIX,visa
-  - DOMAIN-SUFFIX,wolterskluwer
   - DOMAIN-SUFFIX,aquarelle
   - DOMAIN-SUFFIX,diy
   - DOMAIN-SUFFIX,homedepot
@@ -723,7 +714,6 @@ payload:
   - DOMAIN-SUFFIX,java
   - DOMAIN-SUFFIX,jmp
   - DOMAIN-SUFFIX,jprs
-  - DOMAIN-SUFFIX,juniper
   - DOMAIN-SUFFIX,kddi
   - DOMAIN-SUFFIX,kindle
   - DOMAIN-SUFFIX,kpn
@@ -750,7 +740,6 @@ payload:
   - DOMAIN-SUFFIX,rogers
   - DOMAIN-SUFFIX,sakura
   - DOMAIN-SUFFIX,sfr
-  - DOMAIN-SUFFIX,shaw
   - DOMAIN-SUFFIX,skype
   - DOMAIN-SUFFIX,sling
   - DOMAIN-SUFFIX,smart
@@ -771,7 +760,6 @@ payload:
   - DOMAIN-SUFFIX,chanel
   - DOMAIN-SUFFIX,clinique
   - DOMAIN-SUFFIX,lamer
-  - DOMAIN-SUFFIX,natura
   - DOMAIN-SUFFIX,origins
   - DOMAIN-SUFFIX,barefoot
   - DOMAIN-SUFFIX,cuisinella
