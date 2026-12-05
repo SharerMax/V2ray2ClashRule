@@ -111,6 +111,7 @@ payload:
   - DOMAIN-SUFFIX,esp8266.com
   - DOMAIN-SUFFIX,espressif.com
   - DOMAIN-SUFFIX,dbankcloud.ru
+  - DOMAIN-SUFFIX,dt.dbankcloud.ru
   - DOMAIN-SUFFIX,gryphline.cn
   - DOMAIN-SUFFIX,gryphline.com
   - DOMAIN-SUFFIX,gryphline.com.cn
@@ -186,6 +187,7 @@ payload:
   - DOMAIN-SUFFIX,tencent.com.hk
   - DOMAIN-SUFFIX,wetv.vip
   - DOMAIN-SUFFIX,wetvinfo.com
+  - DOMAIN-SUFFIX,htrace.wetvinfo.com
   - DOMAIN-SUFFIX,vivoglobal.com
   - DOMAIN-SUFFIX,rednote.com
   - DOMAIN-SUFFIX,rednote.com.my

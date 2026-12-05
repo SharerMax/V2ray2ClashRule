@@ -21,6 +21,8 @@ payload:
   - DOMAIN,sentry.mindbox.ru
   - DOMAIN,sentry.popmechanic.ru
   - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,o33249.ingest.us.sentry.io
   - DOMAIN,sentry.ozon.ru
@@ -83,6 +85,8 @@ payload:
   - DOMAIN,incoming.telemetry.mozilla.org
   - DOMAIN,incoming-telemetry.thunderbird.net
   - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,o33249.ingest.us.sentry.io
   - DOMAIN,sentry.ppy.sh

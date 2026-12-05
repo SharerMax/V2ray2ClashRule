@@ -33,6 +33,8 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,o33249.ingest.us.sentry.io
   - DOMAIN,openai.qualtrics.com
@@ -1957,6 +1959,8 @@ payload:
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaimerge.com
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
@@ -5259,20 +5263,26 @@ payload:
   - DOMAIN-SUFFIX,bisq.io
   - DOMAIN-SUFFIX,bisq.network
   - DOMAIN-SUFFIX,bitsquare.io
-  - DOMAIN-SUFFIX,bybit.com
-  - DOMAIN-SUFFIX,bycsi.com
-  - DOMAIN-SUFFIX,bytick.com
-  - DOMAIN-SUFFIX,byapis.com
-  - DOMAIN-SUFFIX,bycbe.com
-  - DOMAIN-SUFFIX,bymj.io
   - DOMAIN-SUFFIX,byabcde.com
+  - DOMAIN-SUFFIX,byapis.com
   - DOMAIN-SUFFIX,byapps.net
-  - DOMAIN-SUFFIX,byd3c3.com
-  - DOMAIN-SUFFIX,bybit.biz
   - DOMAIN-SUFFIX,bybdc6.com
   - DOMAIN-SUFFIX,bybit-global.com
+  - DOMAIN-SUFFIX,bybit.biz
   - DOMAIN-SUFFIX,bybit.cloud
+  - DOMAIN-SUFFIX,bybit.com
+  - DOMAIN-SUFFIX,bybit.eu
+  - DOMAIN-SUFFIX,bybit.kz
+  - DOMAIN-SUFFIX,bybit.org
   - DOMAIN-SUFFIX,bybitglobal.com
+  - DOMAIN-SUFFIX,bycbe.com
+  - DOMAIN-SUFFIX,bycsi.com
+  - DOMAIN-SUFFIX,byd3c3.com
+  - DOMAIN-SUFFIX,bymj.io
+  - DOMAIN-SUFFIX,bytick.com
+  - DOMAIN-SUFFIX,wsot2022.com
+  - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+  - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
   - DOMAIN-SUFFIX,coinone.co.kr
   - DOMAIN-SUFFIX,coinonecore.com
   - DOMAIN-SUFFIX,coinonecorp.com

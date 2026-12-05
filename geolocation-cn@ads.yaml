@@ -382,7 +382,6 @@ payload:
   - DOMAIN-SUFFIX,pglstatp-toutiao.com
   - DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
   - DOMAIN-SUFFIX,shoppingads.cn
-  - DOMAIN-SUFFIX,dt.dbankcloud.ru
   - DOMAIN-SUFFIX,youdaoads.com
   - DOMAIN-SUFFIX,a.youdao.com
   - DOMAIN-SUFFIX,admusicpic.music.126.net
@@ -468,7 +467,6 @@ payload:
   - DOMAIN-SUFFIX,gdt.qq.com
   - DOMAIN-SUFFIX,gdtimg.com
   - DOMAIN-SUFFIX,hq-tracking.qq.com
-  - DOMAIN-SUFFIX,htrace.wetvinfo.com
   - DOMAIN-SUFFIX,isdspeed.qq.com
   - DOMAIN-SUFFIX,log.tbs.qq.com
   - DOMAIN-SUFFIX,mdt.qq.com

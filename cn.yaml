@@ -6776,7 +6776,6 @@ payload:
   - DOMAIN-SUFFIX,shanhaitujian.com
   - DOMAIN-SUFFIX,vmall.com
   - DOMAIN-SUFFIX,vmallres.com
-  - DOMAIN-SUFFIX,dt.dbankcloud.ru
   - DOMAIN-SUFFIX,hupun.com
   - DOMAIN-SUFFIX,hupun.com.cn
   - DOMAIN-SUFFIX,kata.com.cn
@@ -7902,7 +7901,6 @@ payload:
   - DOMAIN-SUFFIX,gdt.qq.com
   - DOMAIN-SUFFIX,gdtimg.com
   - DOMAIN-SUFFIX,hq-tracking.qq.com
-  - DOMAIN-SUFFIX,htrace.wetvinfo.com
   - DOMAIN-SUFFIX,isdspeed.qq.com
   - DOMAIN-SUFFIX,log.tbs.qq.com
   - DOMAIN-SUFFIX,mdt.qq.com
