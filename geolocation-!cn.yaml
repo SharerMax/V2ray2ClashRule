@@ -709,31 +709,30 @@ payload:
   - DOMAIN,time4.google.com
   - DOMAIN,ntp.ubuntu.com
   - DOMAIN,time.windows.com
-  - DOMAIN,ut1-wwv.nist.gov
-  - DOMAIN,ntp-b.nist.gov
-  - DOMAIN,ntp-d.nist.gov
-  - DOMAIN,ntp-wwv.nist.gov
-  - DOMAIN,time.nist.gov
-  - DOMAIN,time-a-g.nist.gov
-  - DOMAIN,time-b-g.nist.gov
-  - DOMAIN,time-c-g.nist.gov
-  - DOMAIN,time-d-g.nist.gov
-  - DOMAIN,time-e-g.nist.gov
+  - DOMAIN,ntp.ufe.cz
+  - DOMAIN,time.ufe.cz
+  - DOMAIN,stdtime.gov.hk
+  - DOMAIN,time.hko.hk
   - DOMAIN,time-a-b.nist.gov
-  - DOMAIN,time-b-b.nist.gov
-  - DOMAIN,time-c-b.nist.gov
-  - DOMAIN,time-d-b.nist.gov
-  - DOMAIN,time-e-b.nist.gov
+  - DOMAIN,time-a-g.nist.gov
   - DOMAIN,time-a-wwv.nist.gov
+  - DOMAIN,time-b-b.nist.gov
+  - DOMAIN,time-b-g.nist.gov
   - DOMAIN,time-b-wwv.nist.gov
+  - DOMAIN,time-c-b.nist.gov
+  - DOMAIN,time-c-g.nist.gov
   - DOMAIN,time-c-wwv.nist.gov
+  - DOMAIN,time-d-b.nist.gov
+  - DOMAIN,time-d-g.nist.gov
   - DOMAIN,time-d-wwv.nist.gov
+  - DOMAIN,time-e-b.nist.gov
+  - DOMAIN,time-e-g.nist.gov
   - DOMAIN,time-e-wwv.nist.gov
-  - DOMAIN,ntp-c.colorado.edu
-  - DOMAIN,ut1-time.colorado.edu
-  - DOMAIN,utcnist.colorado.edu
-  - DOMAIN,utcnist2.colorado.edu
-  - DOMAIN,utcnist3.colorado.edu
+  - DOMAIN,time.nist.gov
+  - DOMAIN,ut1-wwv.nist.gov
+  - DOMAIN,time.chu.nrc.ca
+  - DOMAIN,time.nrc.ca
+  - DOMAIN,time.smg.gov.mo
   - DOMAIN,ntp0.ntp-servers.net
   - DOMAIN,ntp1.ntp-servers.net
   - DOMAIN,ntp2.ntp-servers.net
@@ -1998,6 +1997,8 @@ payload:
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,moonshot.ai
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,anythingllm.com
   - DOMAIN-SUFFIX,arena.ai
@@ -18403,9 +18404,7 @@ payload:
   - DOMAIN-SUFFIX,ntp.nic.cz
   - DOMAIN-SUFFIX,ntp.ripe.net
   - DOMAIN-SUFFIX,ntp.se
-  - DOMAIN-SUFFIX,ntp.ufe.cz
   - DOMAIN-SUFFIX,pool.ntp.org
-  - DOMAIN-SUFFIX,time.nrc.ca
   - DOMAIN-SUFFIX,1infra.net
   - DOMAIN-SUFFIX,1password.ca
   - DOMAIN-SUFFIX,1password.co

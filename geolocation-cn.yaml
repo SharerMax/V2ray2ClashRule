@@ -1022,7 +1022,14 @@ payload:
   - DOMAIN-SUFFIX,quehu.com
   - DOMAIN-SUFFIX,wtzw.com
   - DOMAIN-SUFFIX,qingting.fm
+  - DOMAIN-SUFFIX,qingtingfm.com
   - DOMAIN-SUFFIX,qtfm.cn
+  - DOMAIN-SUFFIX,ad-cdn.qingting.fm
+  - DOMAIN-SUFFIX,ad-cdn.qtfm.cn
+  - DOMAIN-SUFFIX,ad.qingting.fm
+  - DOMAIN-SUFFIX,ad.qtfm.cn
+  - DOMAIN-SUFFIX,adlaunch.qingting.fm
+  - DOMAIN-SUFFIX,adlaunch.qtfm.cn
   - DOMAIN-SUFFIX,13a.com
   - DOMAIN-SUFFIX,natfrp.com
   - DOMAIN-SUFFIX,frp-air.com
@@ -4162,8 +4169,6 @@ payload:
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qianwenai.com
-  - DOMAIN-SUFFIX,qwen.ai
-  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
   - DOMAIN-SUFFIX,antafu.com
