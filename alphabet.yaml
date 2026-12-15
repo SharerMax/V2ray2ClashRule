@@ -383,6 +383,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,googleplay.com
   - DOMAIN-SUFFIX,play-fe.googleapis.com
   - DOMAIN-SUFFIX,play-games.googleusercontent.com
@@ -423,6 +424,7 @@ payload:
   - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
@@ -1101,6 +1103,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,doubleclick.com
   - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,fcmatch.google.com
   - DOMAIN-SUFFIX,google-analytics-cn.com
   - DOMAIN-SUFFIX,google-analytics.com

@@ -326,6 +326,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,doubleclick.com
   - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,fcmatch.google.com
   - DOMAIN-SUFFIX,google-analytics-cn.com
   - DOMAIN-SUFFIX,google-analytics.com
@@ -620,7 +621,6 @@ payload:
   - DOMAIN-SUFFIX,crash2.zhihu.com
   - DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
   - DOMAIN-SUFFIX,syh.zybang.com
-  - DOMAIN-SUFFIX,51.la
   - DOMAIN-SUFFIX,51y5.net
   - DOMAIN-SUFFIX,a.adtng.com
   - DOMAIN-SUFFIX,aaxads.com
@@ -638,7 +638,6 @@ payload:
   - DOMAIN-SUFFIX,cfts1tifqr.com
   - DOMAIN-SUFFIX,contentabc.com
   - DOMAIN-SUFFIX,cretgate.com
-  - DOMAIN-SUFFIX,data.flurry.com
   - DOMAIN-SUFFIX,decide.mixpanel.com
   - DOMAIN-SUFFIX,emogi.com
   - DOMAIN-SUFFIX,ero-advertising.com

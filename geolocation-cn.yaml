@@ -2239,7 +2239,6 @@ payload:
   - DOMAIN-SUFFIX,dns.qiyipic.iqiyi.com
   - DOMAIN-SUFFIX,doh.iqiyi.com
   - DOMAIN-SUFFIX,hdns.ksyun.com
-  - DOMAIN-SUFFIX,kuaishou.httpdns.pro
   - DOMAIN-SUFFIX,httpdns.meituan.com
   - DOMAIN-SUFFIX,httpdnsmultiapivip.meituan.com
   - DOMAIN-SUFFIX,httpdnsvip.meituan.com
@@ -2253,6 +2252,7 @@ payload:
   - DOMAIN-SUFFIX,dns.weixin.qq.com
   - DOMAIN-SUFFIX,dns.weixin.qq.com.cn
   - DOMAIN-SUFFIX,httpdns.kg.qq.com
+  - DOMAIN-SUFFIX,httpdns.pro
   - DOMAIN-SUFFIX,httpdns.ocloud.heytapmobi.com
   - DOMAIN-SUFFIX,httpdns.push.heytapmobi.com
   - DOMAIN-SUFFIX,apidns.kwd.inkuai.com
@@ -2266,7 +2266,6 @@ payload:
   - DOMAIN-SUFFIX,httpdns.danuoyi.tbcache.com
   - DOMAIN-SUFFIX,httpdns.gslb.yy.com
   - DOMAIN-SUFFIX,httpdns.kwd.inkuai.com
-  - DOMAIN-SUFFIX,httpdns.pro
   - DOMAIN-SUFFIX,httpdns.volcengineapi.com
   - DOMAIN-SUFFIX,httpdns.yunxindns.com
   - DOMAIN-SUFFIX,httpdns.zhihu.com
@@ -4358,7 +4357,6 @@ payload:
   - DOMAIN-SUFFIX,116cd.net
   - DOMAIN-SUFFIX,anxia.com
   - DOMAIN-SUFFIX,sq.cc
-  - DOMAIN-SUFFIX,alicloudccp.com
   - DOMAIN-SUFFIX,alipan.com
   - DOMAIN-SUFFIX,aliyundrive.cloud
   - DOMAIN-SUFFIX,aliyundrive.com
@@ -4796,6 +4794,7 @@ payload:
   - DOMAIN-SUFFIX,alibabadns.com
   - DOMAIN-SUFFIX,alicdn.com
   - DOMAIN-SUFFIX,alicloudapi.com
+  - DOMAIN-SUFFIX,alicloudccp.com
   - DOMAIN-SUFFIX,alidayu.com
   - DOMAIN-SUFFIX,alidns.com
   - DOMAIN-SUFFIX,aligfwaf.com
@@ -4882,7 +4881,6 @@ payload:
   - DOMAIN-SUFFIX,baichuan-sdk.alicdn.com
   - DOMAIN-SUFFIX,nbsdk-baichuan.alicdn.com
   - DOMAIN-SUFFIX,tce.alicdn.com
-  - DOMAIN-SUFFIX,alicloudccp.com
   - DOMAIN-SUFFIX,alipan.com
   - DOMAIN-SUFFIX,aliyundrive.cloud
   - DOMAIN-SUFFIX,aliyundrive.com
@@ -8354,7 +8352,6 @@ payload:
   - DOMAIN-SUFFIX,84399.com
   - DOMAIN-SUFFIX,885.com
   - DOMAIN-SUFFIX,8m2.net
-  - DOMAIN-SUFFIX,900.la
   - DOMAIN-SUFFIX,900cha.com
   - DOMAIN-SUFFIX,917.com
   - DOMAIN-SUFFIX,91danji.com

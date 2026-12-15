@@ -951,6 +951,7 @@ payload:
   - DOMAIN-SUFFIX,ntp.ntsc.ac.cn
   - DOMAIN-SUFFIX,ntp.org.cn
   - DOMAIN-SUFFIX,mapbox.cn
+  - DOMAIN-SUFFIX,zh.okaapps.com
   - DOMAIN-SUFFIX,reabble.cn
   - DOMAIN-SUFFIX,swiftui.cn
   - DOMAIN-SUFFIX,swiftui.com.cn
@@ -1330,7 +1331,6 @@ payload:
   - DOMAIN-SUFFIX,starbucks.com.cn
   - DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
   - DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
-  - DOMAIN-REGEX,^(.+\.)*zh\.okaapps\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
   - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$

@@ -1943,6 +1943,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,hf.space
@@ -2057,6 +2058,7 @@ payload:
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,tripo3d.ai
+  - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,pubmatic.com
   - DOMAIN-SUFFIX,pubmatic.co.jp
   - DOMAIN-SUFFIX,taboola.com
@@ -3507,6 +3509,7 @@ payload:
   - DOMAIN-SUFFIX,ysx-mm.com
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,myapelsin.ru
@@ -3657,6 +3660,7 @@ payload:
   - DOMAIN-SUFFIX,t-j.ru
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -3666,6 +3670,7 @@ payload:
   - DOMAIN-SUFFIX,t-tolk.ru
   - DOMAIN-SUFFIX,t.finance
   - DOMAIN-SUFFIX,tb-esim.ru
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tconf.ru
@@ -8951,6 +8956,7 @@ payload:
   - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
@@ -18646,6 +18652,7 @@ payload:
   - DOMAIN-SUFFIX,notion.so
   - DOMAIN-SUFFIX,notionusercontent.com
   - DOMAIN-SUFFIX,okaapps.com
+  - DOMAIN-SUFFIX,zh.okaapps.com
   - DOMAIN-SUFFIX,opencollective.com
   - DOMAIN-SUFFIX,omaps.app
   - DOMAIN-SUFFIX,organicmaps.app
@@ -19692,6 +19699,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,googleplay.com
   - DOMAIN-SUFFIX,play-fe.googleapis.com
   - DOMAIN-SUFFIX,play-games.googleusercontent.com
@@ -19732,6 +19740,7 @@ payload:
   - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
@@ -20410,6 +20419,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,doubleclick.com
   - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,fcmatch.google.com
   - DOMAIN-SUFFIX,google-analytics-cn.com
   - DOMAIN-SUFFIX,google-analytics.com
@@ -26617,9 +26627,14 @@ payload:
   - DOMAIN-SUFFIX,boringcompany.com
   - DOMAIN-SUFFIX,timeweb.cloud
   - DOMAIN-SUFFIX,timeweb.com
+  - DOMAIN-SUFFIX,timeweb.org
   - DOMAIN-SUFFIX,timeweb.tech
   - DOMAIN-SUFFIX,timewebcloud.kz
+  - DOMAIN-SUFFIX,tw1.ru
+  - DOMAIN-SUFFIX,tw1.su
+  - DOMAIN-SUFFIX,twc1.net
   - DOMAIN-SUFFIX,twcstorage.ru
+  - DOMAIN-SUFFIX,webtm.ru
   - DOMAIN-SUFFIX,internetdownloadmanager.com
   - DOMAIN-SUFFIX,registeridm.com
   - DOMAIN-SUFFIX,tonec.com
@@ -28006,7 +28021,6 @@ payload:
   - DOMAIN-REGEX,(^|\.)zy[0-9]{4}\.top$
   - DOMAIN-REGEX,(^|\.)zztt[1-6][0-9]\.com$
   - DOMAIN-REGEX,(^|\.)zzz[1-9][0-9]\.top$
-  - DOMAIN-REGEX,^(.+\.)*zh\.okaapps\.com$
   - DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$

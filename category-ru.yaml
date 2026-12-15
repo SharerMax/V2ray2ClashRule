@@ -262,6 +262,7 @@ payload:
   - DOMAIN-SUFFIX,gerwin.io
   - DOMAIN-SUFFIX,giga.chat
   - DOMAIN-SUFFIX,gptunnel.ru
+  - DOMAIN-SUFFIX,kvantora.ai
   - DOMAIN-SUFFIX,polza.ai
   - DOMAIN-SUFFIX,robotext.io
   - DOMAIN-SUFFIX,rugpt.io
@@ -454,6 +455,7 @@ payload:
   - DOMAIN-SUFFIX,pishi-pravilno.ru
   - DOMAIN-SUFFIX,pravilno-pishem.ru
   - DOMAIN-SUFFIX,tak-pravilno.com
+  - DOMAIN-SUFFIX,tomyo.app
   - DOMAIN-SUFFIX,altaiobr04.ru
   - DOMAIN-SUFFIX,chelyabinsk-sgo-edu-74.ru
   - DOMAIN-SUFFIX,hse.ru
@@ -1842,9 +1844,14 @@ payload:
   - DOMAIN-SUFFIX,tildacdn.net
   - DOMAIN-SUFFIX,timeweb.cloud
   - DOMAIN-SUFFIX,timeweb.com
+  - DOMAIN-SUFFIX,timeweb.org
   - DOMAIN-SUFFIX,timeweb.tech
   - DOMAIN-SUFFIX,timewebcloud.kz
+  - DOMAIN-SUFFIX,tw1.ru
+  - DOMAIN-SUFFIX,tw1.su
+  - DOMAIN-SUFFIX,twc1.net
   - DOMAIN-SUFFIX,twcstorage.ru
+  - DOMAIN-SUFFIX,webtm.ru
   - DOMAIN-SUFFIX,ucoz.ae
   - DOMAIN-SUFFIX,ucoz.club
   - DOMAIN-SUFFIX,ucoz.co
@@ -2025,6 +2032,7 @@ payload:
   - DOMAIN-SUFFIX,yango-ads.com
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
+  - DOMAIN-SUFFIX,alfabank.sale
   - DOMAIN-SUFFIX,alfabank.st
   - DOMAIN-SUFFIX,alfadirect.ru
   - DOMAIN-SUFFIX,myapelsin.ru
@@ -2175,6 +2183,7 @@ payload:
   - DOMAIN-SUFFIX,t-j.ru
   - DOMAIN-SUFFIX,t-ofp.ru
   - DOMAIN-SUFFIX,t-pulse.ru
+  - DOMAIN-SUFFIX,t-static-wv.ru
   - DOMAIN-SUFFIX,t-static.ru
   - DOMAIN-SUFFIX,t-stekovka.ru
   - DOMAIN-SUFFIX,t-tech.dev
@@ -2184,6 +2193,7 @@ payload:
   - DOMAIN-SUFFIX,t-tolk.ru
   - DOMAIN-SUFFIX,t.finance
   - DOMAIN-SUFFIX,tb-esim.ru
+  - DOMAIN-SUFFIX,tb.ru
   - DOMAIN-SUFFIX,tbank-online.com
   - DOMAIN-SUFFIX,tbank.ru
   - DOMAIN-SUFFIX,tconf.ru
@@ -2475,8 +2485,8 @@ payload:
   - DOMAIN-SUFFIX,gazfond-pn.ru
   - DOMAIN-SUFFIX,hostland.ru
   - DOMAIN-SUFFIX,litres.ru
-  - DOMAIN-SUFFIX,meteoinfo.ru
   - DOMAIN-SUFFIX,megabitus.com
+  - DOMAIN-SUFFIX,meteoinfo.ru
   - DOMAIN-SUFFIX,ngenix.net
   - DOMAIN-SUFFIX,nplus1.ru
   - DOMAIN-SUFFIX,ognihome.com
@@ -2489,10 +2499,14 @@ payload:
   - DOMAIN-SUFFIX,srv-hub.org
   - DOMAIN-SUFFIX,t1.cloud
   - DOMAIN-SUFFIX,taxsee.com
+  - DOMAIN-SUFFIX,tiwi.pro
   - DOMAIN-SUFFIX,vigo.tech
   - DOMAIN-SUFFIX,vimu.tv
   - DOMAIN-SUFFIX,yourgood.app
   - DOMAIN-SUFFIX,zapishu.me
+  - DOMAIN-SUFFIX,edna.id
+  - DOMAIN-SUFFIX,edna.io
+  - DOMAIN-SUFFIX,edna.ru
   - DOMAIN-SUFFIX,corp.express
   - DOMAIN-SUFFIX,express.ms
   - DOMAIN-SUFFIX,public.express

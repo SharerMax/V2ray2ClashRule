@@ -179,7 +179,6 @@ payload:
   - DOMAIN-SUFFIX,dns.qiyipic.iqiyi.com
   - DOMAIN-SUFFIX,doh.iqiyi.com
   - DOMAIN-SUFFIX,hdns.ksyun.com
-  - DOMAIN-SUFFIX,kuaishou.httpdns.pro
   - DOMAIN-SUFFIX,httpdns.meituan.com
   - DOMAIN-SUFFIX,httpdnsmultiapivip.meituan.com
   - DOMAIN-SUFFIX,httpdnsvip.meituan.com
@@ -193,6 +192,7 @@ payload:
   - DOMAIN-SUFFIX,dns.weixin.qq.com
   - DOMAIN-SUFFIX,dns.weixin.qq.com.cn
   - DOMAIN-SUFFIX,httpdns.kg.qq.com
+  - DOMAIN-SUFFIX,httpdns.pro
   - DOMAIN-SUFFIX,httpdns.ocloud.heytapmobi.com
   - DOMAIN-SUFFIX,httpdns.push.heytapmobi.com
   - DOMAIN-SUFFIX,apidns.kwd.inkuai.com
@@ -206,7 +206,6 @@ payload:
   - DOMAIN-SUFFIX,httpdns.danuoyi.tbcache.com
   - DOMAIN-SUFFIX,httpdns.gslb.yy.com
   - DOMAIN-SUFFIX,httpdns.kwd.inkuai.com
-  - DOMAIN-SUFFIX,httpdns.pro
   - DOMAIN-SUFFIX,httpdns.volcengineapi.com
   - DOMAIN-SUFFIX,httpdns.yunxindns.com
   - DOMAIN-SUFFIX,httpdns.zhihu.com
