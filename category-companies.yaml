@@ -412,6 +412,7 @@ payload:
   - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
   - DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
   - DOMAIN,p-events-delivery.akamaized.net
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,js-cdn.music.apple.com
@@ -467,6 +468,7 @@ payload:
   - DOMAIN,play.itunes.apple.com
   - DOMAIN,podcasts.itunes.apple.com
   - DOMAIN,radio.itunes.apple.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
   - DOMAIN,search.itunes.apple.com

@@ -5,6 +5,7 @@ payload:
   - DOMAIN,alibaba.cdn.steampipe.steamcontent.com
   - DOMAIN,lv.queniujq.cn
   - DOMAIN,xz.pphimalayanrt.com
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,js-cdn.music.apple.com
@@ -44,6 +45,7 @@ payload:
   - DOMAIN,play.itunes.apple.com
   - DOMAIN,podcasts.itunes.apple.com
   - DOMAIN,radio.itunes.apple.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
   - DOMAIN,search.itunes.apple.com
