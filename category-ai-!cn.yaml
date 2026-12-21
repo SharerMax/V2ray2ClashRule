@@ -197,6 +197,7 @@ payload:
   - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tabbit.ai
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,lovable.app
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lovableproject.com

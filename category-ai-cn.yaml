@@ -53,6 +53,8 @@ payload:
   - DOMAIN-SUFFIX,trae.guru
   - DOMAIN-SUFFIX,yoma.cn
   - DOMAIN-SUFFIX,miaibox.com
+  - DOMAIN-SUFFIX,mimo.mi.com
+  - DOMAIN-SUFFIX,mimo.xiaomi.com
   - DOMAIN-SUFFIX,xiaoaiassist.com
   - DOMAIN-SUFFIX,xiaomimimo.com
   - DOMAIN-SUFFIX,liblib.art
@@ -72,10 +74,11 @@ payload:
   - DOMAIN-SUFFIX,happyhorse.cn
   - DOMAIN-SUFFIX,happyshrimp.cn
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
-  - DOMAIN-SUFFIX,yiyan.baidu.com
+  - DOMAIN-SUFFIX,wenxin.baidu.com
   - DOMAIN-SUFFIX,dumate.cn
   - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,miaoda.cn
+  - DOMAIN-SUFFIX,faxingbao.com
   - DOMAIN-SUFFIX,mcpworld.com
   - DOMAIN-SUFFIX,tiangong.cn
   - DOMAIN-SUFFIX,bigmodel.cn
@@ -96,6 +99,7 @@ payload:
   - DOMAIN-SUFFIX,workbuddy.cn
   - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,hunyuan.tencent.com
+  - DOMAIN-SUFFIX,marvis.qq.com
   - DOMAIN-SUFFIX,yuanbao.tencent.com
   - DOMAIN-SUFFIX,yuanqi.tencent.com
   - DOMAIN-SUFFIX,baichuan-ai.com
@@ -104,7 +108,6 @@ payload:
   - DOMAIN-SUFFIX,n.cn
   - DOMAIN-SUFFIX,namiso.com
   - DOMAIN-SUFFIX,miaoyanai.com
-  - DOMAIN-SUFFIX,faxingbao.com
   - DOMAIN-SUFFIX,kechuangai.com
   - DOMAIN-SUFFIX,kling-ai.com
   - DOMAIN-SUFFIX,klingai.com
@@ -134,3 +137,7 @@ payload:
   - DOMAIN-SUFFIX,favonis.com
   - DOMAIN-SUFFIX,favonis.space
   - DOMAIN-SUFFIX,ai-indeed.com
+  - DOMAIN-SUFFIX,stepfun.com
+  - DOMAIN-SUFFIX,hivoice.cn
+  - DOMAIN-SUFFIX,unisound.com
+  - DOMAIN-SUFFIX,yunzhisheng.cn
