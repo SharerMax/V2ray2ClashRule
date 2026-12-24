@@ -191,6 +191,13 @@ payload:
   - DOMAIN,ttk2.nbaonlineservice.com
   - DOMAIN,udp-tracker.shittyurl.org
   - DOMAIN,xtremewrestlingtorrents.net
+  - DOMAIN,dht.ftorrent.com
+  - DOMAIN,dht.libtorrent.org
+  - DOMAIN,dht.transmissionbt.com
+  - DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
+  - DOMAIN,router.bittorrent.com
+  - DOMAIN,router.bt.ouinet.work
+  - DOMAIN,router.utorrent.com
   - DOMAIN-SUFFIX,004430.xyz
   - DOMAIN-SUFFIX,0123456789nonexistent.com
   - DOMAIN-SUFFIX,213891.xyz
