@@ -15,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,binance.us
   - DOMAIN-SUFFIX,binance.vision
   - DOMAIN-SUFFIX,binancecnt.com
+  - DOMAIN-SUFFIX,binancefuture.com
   - DOMAIN-SUFFIX,binancezh.be
   - DOMAIN-SUFFIX,binancezh.biz
   - DOMAIN-SUFFIX,binancezh.cc
