@@ -4477,6 +4477,8 @@ payload:
   - DOMAIN-SUFFIX,allflow.cn
   - DOMAIN-SUFFIX,flowus.cn
   - DOMAIN-SUFFIX,geetest.com
+  - DOMAIN-SUFFIX,geevisit.com
+  - DOMAIN-SUFFIX,gsensebot.com
   - DOMAIN-SUFFIX,hanyi.com
   - DOMAIN-SUFFIX,hanyi.com.cn
   - DOMAIN-SUFFIX,fontstar.com.cn
