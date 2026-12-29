@@ -7,6 +7,7 @@ payload:
   - DOMAIN,linkedin.sc.omtrdc.net
   - DOMAIN,st-ok-pts.cdn-vk.ru
   - DOMAIN,st-ok.cdn-vk.ru
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,adblogger.vk.com
   - DOMAIN,adblogger.vk.ru
   - DOMAIN,ads.vk.com
@@ -624,7 +625,9 @@ payload:
   - DOMAIN-SUFFIX,fansly.com
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,truthsocial.com
+  - DOMAIN-SUFFIX,alive.bar
   - DOMAIN-SUFFIX,joinmastodon.org
   - DOMAIN-SUFFIX,mastodon.online
   - DOMAIN-SUFFIX,mastodon.social
   - DOMAIN-SUFFIX,pawoo.net
+  - DOMAIN-SUFFIX,utopia.cool

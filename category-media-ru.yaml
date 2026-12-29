@@ -136,6 +136,7 @@ payload:
   - DOMAIN-SUFFIX,e1.ru
   - DOMAIN-SUFFIX,ekat.ru
   - DOMAIN-SUFFIX,gazeta.ru
+  - DOMAIN-SUFFIX,mediametrics.ru
   - DOMAIN-SUFFIX,rambler.ru
   - DOMAIN-SUFFIX,eadaily.com
   - DOMAIN-SUFFIX,eadaily.info

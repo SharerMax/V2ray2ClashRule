@@ -32,6 +32,7 @@ payload:
   - DOMAIN,metrics.21-school.ru
   - DOMAIN,sentry.sberauto.com
   - DOMAIN,tracing-http.megamarket.tech
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,analytics-stage.wildberries.ru
   - DOMAIN,analytics.wildberries.ru
   - DOMAIN,marketplace-sentry.wb.ru

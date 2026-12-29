@@ -41,6 +41,7 @@ payload:
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,aisandbox-pa.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,openaiapi-site.azureedge.net
   - DOMAIN,openaiassets.blob.core.windows.net
   - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
@@ -529,6 +530,12 @@ payload:
   - DOMAIN,dfp6rglgjqszk.cloudfront.net
   - DOMAIN,d1k2us671qcoau.cloudfront.net
   - DOMAIN,d2anahhhmp1ffz.cloudfront.net
+  - DOMAIN,jnn-pa.googleapis.com
+  - DOMAIN,wide-youtube.l.google.com
+  - DOMAIN,youtube-ui.l.google.com
+  - DOMAIN,youtube.googleapis.com
+  - DOMAIN,youtubeembeddedplayer.googleapis.com
+  - DOMAIN,youtubei.googleapis.com
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN,dropbox.zendesk.com
   - DOMAIN,paper-attachments.s3.amazonaws.com
@@ -541,6 +548,7 @@ payload:
   - DOMAIN,linkedin.sc.omtrdc.net
   - DOMAIN,st-ok-pts.cdn-vk.ru
   - DOMAIN,st-ok.cdn-vk.ru
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,adblogger.vk.com
   - DOMAIN,adblogger.vk.ru
   - DOMAIN,ads.vk.com
@@ -840,26 +848,6 @@ payload:
   - DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
   - DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
   - DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
-  - DOMAIN,productionresultssa0.blob.core.windows.net
-  - DOMAIN,productionresultssa1.blob.core.windows.net
-  - DOMAIN,productionresultssa2.blob.core.windows.net
-  - DOMAIN,productionresultssa3.blob.core.windows.net
-  - DOMAIN,productionresultssa4.blob.core.windows.net
-  - DOMAIN,productionresultssa5.blob.core.windows.net
-  - DOMAIN,productionresultssa6.blob.core.windows.net
-  - DOMAIN,productionresultssa7.blob.core.windows.net
-  - DOMAIN,productionresultssa8.blob.core.windows.net
-  - DOMAIN,productionresultssa9.blob.core.windows.net
-  - DOMAIN,productionresultssa10.blob.core.windows.net
-  - DOMAIN,productionresultssa11.blob.core.windows.net
-  - DOMAIN,productionresultssa12.blob.core.windows.net
-  - DOMAIN,productionresultssa13.blob.core.windows.net
-  - DOMAIN,productionresultssa14.blob.core.windows.net
-  - DOMAIN,productionresultssa15.blob.core.windows.net
-  - DOMAIN,productionresultssa16.blob.core.windows.net
-  - DOMAIN,productionresultssa17.blob.core.windows.net
-  - DOMAIN,productionresultssa18.blob.core.windows.net
-  - DOMAIN,productionresultssa19.blob.core.windows.net
   - DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
   - DOMAIN,homebrew.bintray.com
   - DOMAIN,d29vzk4ow07wi7.cloudfront.net
@@ -1074,6 +1062,7 @@ payload:
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,aisandbox-pa.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,redirector.c.play.google.com
   - DOMAIN,scholar.google.ae
   - DOMAIN,scholar.google.at
@@ -1174,6 +1163,12 @@ payload:
   - DOMAIN,mtalk-staging.google.com
   - DOMAIN,mtalk.google.com
   - DOMAIN,mtalk4.google.com
+  - DOMAIN,jnn-pa.googleapis.com
+  - DOMAIN,wide-youtube.l.google.com
+  - DOMAIN,youtube-ui.l.google.com
+  - DOMAIN,youtube.googleapis.com
+  - DOMAIN,youtubeembeddedplayer.googleapis.com
+  - DOMAIN,youtubei.googleapis.com
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
   - DOMAIN,analytics.google.com
@@ -1389,6 +1384,7 @@ payload:
   - DOMAIN,api-edge.apps.apple.com
   - DOMAIN,communities.apple.com
   - DOMAIN,configuration.ls.apple.com
+  - DOMAIN,device-config.pcms.apple.com
   - DOMAIN,discussionschinese.apple.com
   - DOMAIN,fides-pol.apple.com
   - DOMAIN,gspe12-cn-ssl.ls.apple.com
@@ -1738,26 +1734,6 @@ payload:
   - DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
   - DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
   - DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
-  - DOMAIN,productionresultssa0.blob.core.windows.net
-  - DOMAIN,productionresultssa1.blob.core.windows.net
-  - DOMAIN,productionresultssa2.blob.core.windows.net
-  - DOMAIN,productionresultssa3.blob.core.windows.net
-  - DOMAIN,productionresultssa4.blob.core.windows.net
-  - DOMAIN,productionresultssa5.blob.core.windows.net
-  - DOMAIN,productionresultssa6.blob.core.windows.net
-  - DOMAIN,productionresultssa7.blob.core.windows.net
-  - DOMAIN,productionresultssa8.blob.core.windows.net
-  - DOMAIN,productionresultssa9.blob.core.windows.net
-  - DOMAIN,productionresultssa10.blob.core.windows.net
-  - DOMAIN,productionresultssa11.blob.core.windows.net
-  - DOMAIN,productionresultssa12.blob.core.windows.net
-  - DOMAIN,productionresultssa13.blob.core.windows.net
-  - DOMAIN,productionresultssa14.blob.core.windows.net
-  - DOMAIN,productionresultssa15.blob.core.windows.net
-  - DOMAIN,productionresultssa16.blob.core.windows.net
-  - DOMAIN,productionresultssa17.blob.core.windows.net
-  - DOMAIN,productionresultssa18.blob.core.windows.net
-  - DOMAIN,productionresultssa19.blob.core.windows.net
   - DOMAIN,az764295.vo.msecnd.net
   - DOMAIN,bingsettingssearch.trafficmanager.net
   - DOMAIN,builds.dotnet.microsoft.com
@@ -1960,6 +1936,7 @@ payload:
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.co
@@ -5224,6 +5201,7 @@ payload:
   - DOMAIN-SUFFIX,fragment.com
   - DOMAIN-SUFFIX,graph.org
   - DOMAIN-SUFFIX,quiz.directory
+  - DOMAIN-SUFFIX,stel.com
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tdesktop.com
   - DOMAIN-SUFFIX,telega.one
@@ -5469,6 +5447,7 @@ payload:
   - DOMAIN-SUFFIX,mexc.com
   - DOMAIN-SUFFIX,mexcsensors.com
   - DOMAIN-SUFFIX,mytokenapi.com
+  - DOMAIN-SUFFIX,nano.org
   - DOMAIN-SUFFIX,nodereal.io
   - DOMAIN-SUFFIX,oasis.io
   - DOMAIN-SUFFIX,onemoment.cc
@@ -7701,6 +7680,7 @@ payload:
   - DOMAIN-SUFFIX,genshinimpact.com
   - DOMAIN-SUFFIX,honkaiimpact3.com
   - DOMAIN-SUFFIX,honkaistarrail.com
+  - DOMAIN-SUFFIX,starrails.com
   - DOMAIN-SUFFIX,hoyo.link
   - DOMAIN-SUFFIX,hoyolab.com
   - DOMAIN-SUFFIX,hoyoverse.com
@@ -9007,12 +8987,10 @@ payload:
   - DOMAIN-SUFFIX,ggpht.cn
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,googlevideo.com
-  - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
-  - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
   - DOMAIN-SUFFIX,youtube.al
   - DOMAIN-SUFFIX,youtube.am
@@ -9036,11 +9014,16 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.id
   - DOMAIN-SUFFIX,youtube.co.il
   - DOMAIN-SUFFIX,youtube.co.in
+  - DOMAIN-SUFFIX,youtube.co.it
   - DOMAIN-SUFFIX,youtube.co.jp
   - DOMAIN-SUFFIX,youtube.co.ke
   - DOMAIN-SUFFIX,youtube.co.kr
   - DOMAIN-SUFFIX,youtube.co.ma
+  - DOMAIN-SUFFIX,youtube.co.me
+  - DOMAIN-SUFFIX,youtube.co.ni
+  - DOMAIN-SUFFIX,youtube.co.nl
   - DOMAIN-SUFFIX,youtube.co.nz
+  - DOMAIN-SUFFIX,youtube.co.rs
   - DOMAIN-SUFFIX,youtube.co.th
   - DOMAIN-SUFFIX,youtube.co.tz
   - DOMAIN-SUFFIX,youtube.co.ug
@@ -9058,6 +9041,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.br
   - DOMAIN-SUFFIX,youtube.com.by
   - DOMAIN-SUFFIX,youtube.com.co
+  - DOMAIN-SUFFIX,youtube.com.cy
   - DOMAIN-SUFFIX,youtube.com.do
   - DOMAIN-SUFFIX,youtube.com.ec
   - DOMAIN-SUFFIX,youtube.com.ee
@@ -9071,6 +9055,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.hr
   - DOMAIN-SUFFIX,youtube.com.jm
   - DOMAIN-SUFFIX,youtube.com.jo
+  - DOMAIN-SUFFIX,youtube.com.kh
   - DOMAIN-SUFFIX,youtube.com.kw
   - DOMAIN-SUFFIX,youtube.com.lb
   - DOMAIN-SUFFIX,youtube.com.lv
@@ -9103,17 +9088,19 @@ payload:
   - DOMAIN-SUFFIX,youtube.cz
   - DOMAIN-SUFFIX,youtube.de
   - DOMAIN-SUFFIX,youtube.dk
+  - DOMAIN-SUFFIX,youtube.ec
   - DOMAIN-SUFFIX,youtube.ee
   - DOMAIN-SUFFIX,youtube.es
   - DOMAIN-SUFFIX,youtube.fi
   - DOMAIN-SUFFIX,youtube.fr
   - DOMAIN-SUFFIX,youtube.ge
-  - DOMAIN-SUFFIX,youtube.googleapis.com
   - DOMAIN-SUFFIX,youtube.gr
   - DOMAIN-SUFFIX,youtube.gt
   - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-SUFFIX,youtube.hn
   - DOMAIN-SUFFIX,youtube.hr
   - DOMAIN-SUFFIX,youtube.hu
+  - DOMAIN-SUFFIX,youtube.id
   - DOMAIN-SUFFIX,youtube.ie
   - DOMAIN-SUFFIX,youtube.in
   - DOMAIN-SUFFIX,youtube.iq
@@ -9124,6 +9111,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.kr
   - DOMAIN-SUFFIX,youtube.kz
   - DOMAIN-SUFFIX,youtube.la
+  - DOMAIN-SUFFIX,youtube.li
   - DOMAIN-SUFFIX,youtube.lk
   - DOMAIN-SUFFIX,youtube.lt
   - DOMAIN-SUFFIX,youtube.lu
@@ -9165,8 +9153,8 @@ payload:
   - DOMAIN-SUFFIX,youtube.ug
   - DOMAIN-SUFFIX,youtube.uy
   - DOMAIN-SUFFIX,youtube.vn
+  - DOMAIN-SUFFIX,youtubebrandcast.com
   - DOMAIN-SUFFIX,youtubeeducation.com
-  - DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
   - DOMAIN-SUFFIX,youtubefanfest.com
   - DOMAIN-SUFFIX,youtubegaming.com
   - DOMAIN-SUFFIX,youtubego.co.id
@@ -9175,9 +9163,10 @@ payload:
   - DOMAIN-SUFFIX,youtubego.com.br
   - DOMAIN-SUFFIX,youtubego.id
   - DOMAIN-SUFFIX,youtubego.in
-  - DOMAIN-SUFFIX,youtubei.googleapis.com
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,youtubemobilesupport.com
+  - DOMAIN-SUFFIX,youtubemusic.com
+  - DOMAIN-SUFFIX,youtubetv.com
   - DOMAIN-SUFFIX,yt.be
   - DOMAIN-SUFFIX,ytimg.com
   - DOMAIN-SUFFIX,ads.youtube.com
@@ -9434,6 +9423,9 @@ payload:
   - DOMAIN-SUFFIX,rutrk.org
   - DOMAIN-SUFFIX,soyjak.party
   - DOMAIN-SUFFIX,soyjak.st
+  - DOMAIN-SUFFIX,v2ex.co
+  - DOMAIN-SUFFIX,v2ex.com
+  - DOMAIN-SUFFIX,v2ex.pro
   - DOMAIN-SUFFIX,xda-cdn.com
   - DOMAIN-SUFFIX,xda-developers.com
   - DOMAIN-SUFFIX,xdaforums.com
@@ -9453,8 +9445,6 @@ payload:
   - DOMAIN-SUFFIX,safechat.com
   - DOMAIN-SUFFIX,sis001.com
   - DOMAIN-SUFFIX,spacebattles.com
-  - DOMAIN-SUFFIX,v2ex.co
-  - DOMAIN-SUFFIX,v2ex.com
   - DOMAIN-SUFFIX,bsky.app
   - DOMAIN-SUFFIX,bsky.network
   - DOMAIN-SUFFIX,bsky.social
@@ -10063,10 +10053,12 @@ payload:
   - DOMAIN-SUFFIX,fansly.com
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,truthsocial.com
+  - DOMAIN-SUFFIX,alive.bar
   - DOMAIN-SUFFIX,joinmastodon.org
   - DOMAIN-SUFFIX,mastodon.online
   - DOMAIN-SUFFIX,mastodon.social
   - DOMAIN-SUFFIX,pawoo.net
+  - DOMAIN-SUFFIX,utopia.cool
   - DOMAIN-SUFFIX,9to5google.com
   - DOMAIN-SUFFIX,9to5mac.com
   - DOMAIN-SUFFIX,9to5terminal.com
@@ -19756,6 +19748,7 @@ payload:
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,googleplay.com
   - DOMAIN-SUFFIX,play-fe.googleapis.com
@@ -19794,12 +19787,10 @@ payload:
   - DOMAIN-SUFFIX,ggpht.cn
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,googlevideo.com
-  - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
-  - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
   - DOMAIN-SUFFIX,youtube.al
   - DOMAIN-SUFFIX,youtube.am
@@ -19823,11 +19814,16 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.id
   - DOMAIN-SUFFIX,youtube.co.il
   - DOMAIN-SUFFIX,youtube.co.in
+  - DOMAIN-SUFFIX,youtube.co.it
   - DOMAIN-SUFFIX,youtube.co.jp
   - DOMAIN-SUFFIX,youtube.co.ke
   - DOMAIN-SUFFIX,youtube.co.kr
   - DOMAIN-SUFFIX,youtube.co.ma
+  - DOMAIN-SUFFIX,youtube.co.me
+  - DOMAIN-SUFFIX,youtube.co.ni
+  - DOMAIN-SUFFIX,youtube.co.nl
   - DOMAIN-SUFFIX,youtube.co.nz
+  - DOMAIN-SUFFIX,youtube.co.rs
   - DOMAIN-SUFFIX,youtube.co.th
   - DOMAIN-SUFFIX,youtube.co.tz
   - DOMAIN-SUFFIX,youtube.co.ug
@@ -19845,6 +19841,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.br
   - DOMAIN-SUFFIX,youtube.com.by
   - DOMAIN-SUFFIX,youtube.com.co
+  - DOMAIN-SUFFIX,youtube.com.cy
   - DOMAIN-SUFFIX,youtube.com.do
   - DOMAIN-SUFFIX,youtube.com.ec
   - DOMAIN-SUFFIX,youtube.com.ee
@@ -19858,6 +19855,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.hr
   - DOMAIN-SUFFIX,youtube.com.jm
   - DOMAIN-SUFFIX,youtube.com.jo
+  - DOMAIN-SUFFIX,youtube.com.kh
   - DOMAIN-SUFFIX,youtube.com.kw
   - DOMAIN-SUFFIX,youtube.com.lb
   - DOMAIN-SUFFIX,youtube.com.lv
@@ -19890,17 +19888,19 @@ payload:
   - DOMAIN-SUFFIX,youtube.cz
   - DOMAIN-SUFFIX,youtube.de
   - DOMAIN-SUFFIX,youtube.dk
+  - DOMAIN-SUFFIX,youtube.ec
   - DOMAIN-SUFFIX,youtube.ee
   - DOMAIN-SUFFIX,youtube.es
   - DOMAIN-SUFFIX,youtube.fi
   - DOMAIN-SUFFIX,youtube.fr
   - DOMAIN-SUFFIX,youtube.ge
-  - DOMAIN-SUFFIX,youtube.googleapis.com
   - DOMAIN-SUFFIX,youtube.gr
   - DOMAIN-SUFFIX,youtube.gt
   - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-SUFFIX,youtube.hn
   - DOMAIN-SUFFIX,youtube.hr
   - DOMAIN-SUFFIX,youtube.hu
+  - DOMAIN-SUFFIX,youtube.id
   - DOMAIN-SUFFIX,youtube.ie
   - DOMAIN-SUFFIX,youtube.in
   - DOMAIN-SUFFIX,youtube.iq
@@ -19911,6 +19911,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.kr
   - DOMAIN-SUFFIX,youtube.kz
   - DOMAIN-SUFFIX,youtube.la
+  - DOMAIN-SUFFIX,youtube.li
   - DOMAIN-SUFFIX,youtube.lk
   - DOMAIN-SUFFIX,youtube.lt
   - DOMAIN-SUFFIX,youtube.lu
@@ -19952,8 +19953,8 @@ payload:
   - DOMAIN-SUFFIX,youtube.ug
   - DOMAIN-SUFFIX,youtube.uy
   - DOMAIN-SUFFIX,youtube.vn
+  - DOMAIN-SUFFIX,youtubebrandcast.com
   - DOMAIN-SUFFIX,youtubeeducation.com
-  - DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
   - DOMAIN-SUFFIX,youtubefanfest.com
   - DOMAIN-SUFFIX,youtubegaming.com
   - DOMAIN-SUFFIX,youtubego.co.id
@@ -19962,9 +19963,10 @@ payload:
   - DOMAIN-SUFFIX,youtubego.com.br
   - DOMAIN-SUFFIX,youtubego.id
   - DOMAIN-SUFFIX,youtubego.in
-  - DOMAIN-SUFFIX,youtubei.googleapis.com
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,youtubemobilesupport.com
+  - DOMAIN-SUFFIX,youtubemusic.com
+  - DOMAIN-SUFFIX,youtubetv.com
   - DOMAIN-SUFFIX,yt.be
   - DOMAIN-SUFFIX,ytimg.com
   - DOMAIN-SUFFIX,ads.youtube.com
@@ -26404,6 +26406,7 @@ payload:
   - DOMAIN-SUFFIX,reg.cloud
   - DOMAIN-SUFFIX,reg.com
   - DOMAIN-SUFFIX,reg.ru
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,restream-media.net
   - DOMAIN-SUFFIX,restream.ru
   - DOMAIN-SUFFIX,more.tv
@@ -28087,9 +28090,11 @@ payload:
   - DOMAIN-REGEX,(^|\.)zztt[1-6][0-9]\.com$
   - DOMAIN-REGEX,(^|\.)zzz[1-9][0-9]\.top$
   - DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+  - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
   - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
   - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
   - DOMAIN-REGEX,.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
+  - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
   - DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$

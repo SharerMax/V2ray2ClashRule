@@ -3555,6 +3555,7 @@ payload:
   - DOMAIN-SUFFIX,yaduo.com
   - DOMAIN-SUFFIX,zhuge.com
   - DOMAIN-SUFFIX,ziniao.com
+  - DOMAIN-SUFFIX,zjxingyun.xin
   - DOMAIN-SUFFIX,b3log.org
   - DOMAIN-SUFFIX,b3logfile.com
   - DOMAIN-SUFFIX,hacpai.com
@@ -4182,6 +4183,7 @@ payload:
   - DOMAIN-SUFFIX,instreet.com
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,hi-butterfly.cn
@@ -5488,6 +5490,7 @@ payload:
   - DOMAIN-SUFFIX,instreet.com
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,hi-butterfly.cn
@@ -8853,6 +8856,7 @@ payload:
   - DOMAIN-SUFFIX,kanzhun.com
   - DOMAIN-SUFFIX,kaopu001.com
   - DOMAIN-SUFFIX,kcttpa.com
+  - DOMAIN-SUFFIX,kdgalaxy.com
   - DOMAIN-SUFFIX,kejet.net
   - DOMAIN-SUFFIX,keyoo.com
   - DOMAIN-SUFFIX,kimiss.com

@@ -66,7 +66,9 @@ payload:
   - DOMAIN-SUFFIX,ibytedtos.com
   - DOMAIN-SUFFIX,ibyteimg.com
   - DOMAIN-SUFFIX,capcut.com
+  - DOMAIN-SUFFIX,capcutapi.com
   - DOMAIN-SUFFIX,capcutcdn-us.com
+  - DOMAIN-SUFFIX,capcutstatic.com
   - DOMAIN-SUFFIX,ccbintl.com.hk
   - DOMAIN-SUFFIX,ccbseoul.com
   - DOMAIN-SUFFIX,speedtest.hk.chinamobile.com

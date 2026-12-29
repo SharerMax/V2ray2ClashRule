@@ -101,6 +101,7 @@ payload:
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,ads-gate.wildberries.ru
   - DOMAIN,ads-media.wildberries.ru
   - DOMAIN,ads.wildberries.ru

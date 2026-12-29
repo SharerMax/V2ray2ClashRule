@@ -37,7 +37,9 @@ payload:
   - DOMAIN-SUFFIX,log.dzen.ru
   - DOMAIN-SUFFIX,apptracer.ru
   - DOMAIN-SUFFIX,metrics.viqeo.tv
+  - DOMAIN-SUFFIX,tns-counter.ru
   - DOMAIN-SUFFIX,clickstream.sberbank.ru
+  - DOMAIN-SUFFIX,yadro.ru
   - DOMAIN-SUFFIX,appmetrica.yandex.com
   - DOMAIN-SUFFIX,appmetrica.yandex.net
   - DOMAIN-SUFFIX,appmetrica.yandex.ru

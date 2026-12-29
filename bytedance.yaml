@@ -63,6 +63,7 @@ payload:
   - DOMAIN-SUFFIX,instreet.com
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,hi-butterfly.cn
@@ -864,7 +865,9 @@ payload:
   - DOMAIN-SUFFIX,vlabvod.com
   - DOMAIN-SUFFIX,capcut.cn
   - DOMAIN-SUFFIX,capcut.com
+  - DOMAIN-SUFFIX,capcutapi.com
   - DOMAIN-SUFFIX,capcutcdn-us.com
+  - DOMAIN-SUFFIX,capcutstatic.com
   - DOMAIN-SUFFIX,toutiao.com
   - DOMAIN-SUFFIX,toutiaoapi.com
   - DOMAIN-SUFFIX,toutiaocdn.com

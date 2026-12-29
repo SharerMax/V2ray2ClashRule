@@ -20,6 +20,7 @@ payload:
   - DOMAIN,sentry.ppy.sh
   - DOMAIN,disney.my.sentry.io
   - DOMAIN,o4504926511693824.ingest.sentry.io
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,stats.vk-portal.net
   - DOMAIN,sentry.ppy.sh
   - DOMAIN,crashlyticsreports-pa.googleapis.com

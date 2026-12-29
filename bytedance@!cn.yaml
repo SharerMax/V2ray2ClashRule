@@ -55,4 +55,6 @@ payload:
   - DOMAIN-SUFFIX,ibytedtos.com
   - DOMAIN-SUFFIX,ibyteimg.com
   - DOMAIN-SUFFIX,capcut.com
+  - DOMAIN-SUFFIX,capcutapi.com
   - DOMAIN-SUFFIX,capcutcdn-us.com
+  - DOMAIN-SUFFIX,capcutstatic.com

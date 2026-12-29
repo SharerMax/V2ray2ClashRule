@@ -47,6 +47,7 @@ payload:
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com
   - DOMAIN,o4504926511693824.ingest.sentry.io
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,adblogger.vk.com
   - DOMAIN,adblogger.vk.ru
   - DOMAIN,ads.vk.com
