@@ -18,8 +18,6 @@ payload:
   - DOMAIN,stats.dev.telega.info
   - DOMAIN,stats.rustore.ru
   - DOMAIN,stats.telega.info
-  - DOMAIN,dc.applicationinsights.azure.com
-  - DOMAIN,live.applicationinsights.azure.com
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,dc.services.visualstudio.com
@@ -40,7 +38,7 @@ payload:
   - DOMAIN-SUFFIX,log.dzen.ru
   - DOMAIN-SUFFIX,apptracer.ru
   - DOMAIN-SUFFIX,metrics.viqeo.tv
-  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
+  - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,cafe.github.com
   - DOMAIN-SUFFIX,collector.github.com
   - DOMAIN-SUFFIX,browser.events.data.msn.cn

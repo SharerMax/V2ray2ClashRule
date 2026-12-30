@@ -10,6 +10,8 @@ payload:
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,dc.services.visualstudio.com
   - DOMAIN,rt.services.visualstudio.com
+  - DOMAIN,stats.wordpress.com
+  - DOMAIN,stats.wp.com
   - DOMAIN-SUFFIX,cafe.github.com
   - DOMAIN-SUFFIX,collector.github.com
   - DOMAIN-SUFFIX,analytics.cloud.unity3d.com

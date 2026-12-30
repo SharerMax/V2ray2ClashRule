@@ -21,6 +21,7 @@ payload:
   - DOMAIN-SUFFIX,swiftui.com.cn
   - DOMAIN-SUFFIX,researchkit.cn
   - DOMAIN-SUFFIX,researchkit.com.cn
+  - DOMAIN-SUFFIX,azurecr.cn
   - DOMAIN-SUFFIX,jetbrains.com.cn
   - DOMAIN-SUFFIX,cdn.jetbrains.com
   - DOMAIN-SUFFIX,microsoftreactor.cn

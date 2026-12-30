@@ -40,5 +40,9 @@ payload:
   - DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
   - DOMAIN-SUFFIX,tiktokv.com.edgekey.net
   - DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
+  - DOMAIN-SUFFIX,ads-api.tiktok.com
+  - DOMAIN-SUFFIX,ads-sg.tiktok.com
+  - DOMAIN-SUFFIX,ads.tiktok.com
+  - DOMAIN-SUFFIX,analytics-sg.tiktok.com
   - DOMAIN-SUFFIX,analytics.tiktok.com
   - DOMAIN-SUFFIX,webnovel.com

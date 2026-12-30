@@ -1901,7 +1901,6 @@ payload:
   - DOMAIN-SUFFIX,whoosh-bike.ru
   - DOMAIN-SUFFIX,whoosh.bike
   - DOMAIN-SUFFIX,yadro.com
-  - DOMAIN-SUFFIX,yadro.ru
   - DOMAIN-SUFFIX,yadrocom.ru
   - DOMAIN-SUFFIX,kinopoisk.ru
   - DOMAIN-SUFFIX,kinopoisk-ru.clstorage.net
@@ -2249,6 +2248,7 @@ payload:
   - DOMAIN-SUFFIX,pochtabank.ru
   - DOMAIN-SUFFIX,rncb.ru
   - DOMAIN-SUFFIX,sbpvtb.ru
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vtb-direct.com
   - DOMAIN-SUFFIX,vtb-grants.fut.ru
   - DOMAIN-SUFFIX,vtb.com
@@ -2514,6 +2514,7 @@ payload:
   - DOMAIN-SUFFIX,targetads.io
   - DOMAIN-SUFFIX,terratraf.com
   - DOMAIN-SUFFIX,terratraf.io
+  - DOMAIN-SUFFIX,yadro.ru
   - DOMAIN-SUFFIX,1440.space
   - DOMAIN-SUFFIX,3ebra.net
   - DOMAIN-SUFFIX,apptrackpets.com

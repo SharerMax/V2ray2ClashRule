@@ -47,6 +47,7 @@ payload:
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com
   - DOMAIN,o4504926511693824.ingest.sentry.io
+  - DOMAIN,ads-api.twitter.com
   - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,adblogger.vk.com
   - DOMAIN,adblogger.vk.ru
@@ -161,7 +162,9 @@ payload:
   - DOMAIN-SUFFIX,insights-collector.gog.com
   - DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
   - DOMAIN-SUFFIX,ads-pixiv.net
-  - DOMAIN-SUFFIX,analytics.tiktok.com
+  - DOMAIN-SUFFIX,ads-api.tiktok.com
+  - DOMAIN-SUFFIX,ads-sg.tiktok.com
+  - DOMAIN-SUFFIX,ads.tiktok.com
   - DOMAIN-SUFFIX,ads.youtube.com
   - DOMAIN-SUFFIX,log.dzen.ru
   - DOMAIN-SUFFIX,ms.dzen.ru

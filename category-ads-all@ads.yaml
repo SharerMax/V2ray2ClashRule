@@ -101,6 +101,7 @@ payload:
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com
+  - DOMAIN,ads-api.twitter.com
   - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,ads-gate.wildberries.ru
   - DOMAIN,ads-media.wildberries.ru
@@ -629,10 +630,6 @@ payload:
   - DOMAIN-SUFFIX,openxcdn.net
   - DOMAIN-SUFFIX,openxenterprise.com
   - DOMAIN-SUFFIX,openxmarket.asia
-  - DOMAIN-SUFFIX,segment.com
-  - DOMAIN-SUFFIX,segment.io
-  - DOMAIN-SUFFIX,segmenthub.com
-  - DOMAIN-SUFFIX,segmentify.com
   - DOMAIN-SUFFIX,ssacdn.com
   - DOMAIN-SUFFIX,supersonic.com
   - DOMAIN-SUFFIX,supersonicads.com

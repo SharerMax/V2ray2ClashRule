@@ -101,6 +101,7 @@ payload:
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com
+  - DOMAIN,ads-api.twitter.com
   - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,ads-gate.wildberries.ru
   - DOMAIN,ads-media.wildberries.ru
@@ -136,17 +137,8 @@ payload:
   - DOMAIN,mc.yango.com
   - DOMAIN,pixel.yandex.com
   - DOMAIN,report.ap.yandex-net.ru
-  - DOMAIN,apilog-web.acfun.cn
   - DOMAIN,stats.avito.ru
   - DOMAIN,disney.my.sentry.io
-  - DOMAIN,log3-applog-hl.fqnovel.com
-  - DOMAIN,log3-applog.fqnovel.com
-  - DOMAIN,log5-applog-hl.fqnovel.com
-  - DOMAIN,log5-applog.fqnovel.com
-  - DOMAIN,rtlog3-applog-hl.fqnovel.com
-  - DOMAIN,rtlog3-applog.fqnovel.com
-  - DOMAIN,rtlog5-applog-hl.fqnovel.com
-  - DOMAIN,rtlog5-applog.fqnovel.com
   - DOMAIN,sentry.hetzner.company
   - DOMAIN,metrika.kontur.ru
   - DOMAIN,sentry.kontur.host
@@ -176,7 +168,6 @@ payload:
   - DOMAIN,metrics.21-school.ru
   - DOMAIN,sentry.sberauto.com
   - DOMAIN,tracing-http.megamarket.tech
-  - DOMAIN,stats.vk-portal.net
   - DOMAIN,analytics-stage.wildberries.ru
   - DOMAIN,analytics.wildberries.ru
   - DOMAIN,marketplace-sentry.wb.ru
@@ -666,6 +657,10 @@ payload:
   - DOMAIN-SUFFIX,crash2.zhihu.com
   - DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
   - DOMAIN-SUFFIX,syh.zybang.com
+  - DOMAIN-SUFFIX,segment.com
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,segmenthub.com
+  - DOMAIN-SUFFIX,segmentify.com
   - DOMAIN-SUFFIX,adash-c.m.taobao.com
   - DOMAIN-SUFFIX,adash-c.ut.taobao.com
   - DOMAIN-SUFFIX,adash.m.taobao.com
@@ -682,12 +677,6 @@ payload:
   - DOMAIN-SUFFIX,m-adash.m.taobao.com
   - DOMAIN-SUFFIX,retcode.taobao.com
   - DOMAIN-SUFFIX,v6-adashx.ut.taobao.com
-  - DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
-  - DOMAIN-SUFFIX,adash.man.aliyuncs.com
-  - DOMAIN-SUFFIX,adashx.ut.amap.com
-  - DOMAIN-SUFFIX,dualstack-logs.amap.com
-  - DOMAIN-SUFFIX,logs.amap.com
-  - DOMAIN-SUFFIX,v6-adashx.ut.amap.com
   - DOMAIN-SUFFIX,api-secure.amplitude.com
   - DOMAIN-SUFFIX,api-secure.eu.amplitude.com
   - DOMAIN-SUFFIX,api-sr.amplitude.com
@@ -713,17 +702,12 @@ payload:
   - DOMAIN-SUFFIX,pimlog.baidu.com
   - DOMAIN-SUFFIX,extlog.snssdk.com
   - DOMAIN-SUFFIX,log.zijieapi.com
-  - DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
   - DOMAIN-SUFFIX,logger.qmai.cn
   - DOMAIN-SUFFIX,tracking.mcdonalds.com.cn
   - DOMAIN-SUFFIX,trackingprd.hwwt8.com
   - DOMAIN-SUFFIX,trackserver.shuxinyc.com
   - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
   - DOMAIN-SUFFIX,metrics.duolingo.com
-  - DOMAIN-SUFFIX,log.dzen.ru
-  - DOMAIN-SUFFIX,adashx.ut.ele.me
-  - DOMAIN-SUFFIX,h-adashx.ut.ele.me
-  - DOMAIN-SUFFIX,v6-adashx.ut.ele.me
   - DOMAIN-SUFFIX,insights-collector.gog.com
   - DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
   - DOMAIN-SUFFIX,log.hunantv.com
@@ -735,13 +719,10 @@ payload:
   - DOMAIN-SUFFIX,metrics.viqeo.tv
   - DOMAIN-SUFFIX,nelreports.net
   - DOMAIN-SUFFIX,log-upload.mihoyo.com
-  - DOMAIN-SUFFIX,browser.events.data.msn.cn
-  - DOMAIN-SUFFIX,browser.events.data.msn.com
   - DOMAIN-SUFFIX,analytics.163.com
   - DOMAIN-SUFFIX,crash.163.com
   - DOMAIN-SUFFIX,crashlytics.163.com
   - DOMAIN-SUFFIX,sentry.music.163.com
-  - DOMAIN-SUFFIX,clickstream.sberbank.ru
   - DOMAIN-SUFFIX,beacon.sina.com.cn
   - DOMAIN-SUFFIX,log.sina.cn
   - DOMAIN-SUFFIX,log2.sina.cn
@@ -762,19 +743,6 @@ payload:
   - DOMAIN-SUFFIX,sngmta.qq.com
   - DOMAIN-SUFFIX,tpstelemetry.tencent.com
   - DOMAIN-SUFFIX,trace.qq.com
-  - DOMAIN-SUFFIX,badjs.weixinbridge.com
-  - DOMAIN-SUFFIX,monitor.music.qq.com
-  - DOMAIN-SUFFIX,report.tencentmusic.com
-  - DOMAIN-SUFFIX,stat.y.qq.com
-  - DOMAIN-SUFFIX,alog.umeng.com
-  - DOMAIN-SUFFIX,alog.umengcloud.com
-  - DOMAIN-SUFFIX,alogs.umeng.com
-  - DOMAIN-SUFFIX,alogus.umeng.com
-  - DOMAIN-SUFFIX,cnlogs.umeng.com
-  - DOMAIN-SUFFIX,cnlogs.umengcloud.com
-  - DOMAIN-SUFFIX,plbslog.umeng.com
-  - DOMAIN-SUFFIX,ulogs.umeng.com
-  - DOMAIN-SUFFIX,ulogs.umengcloud.com
   - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
   - DOMAIN-SUFFIX,perf.cloud.unity3d.com
   - DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
@@ -800,16 +768,6 @@ payload:
   - DOMAIN-SUFFIX,webvisor.org
   - DOMAIN-SUFFIX,yandex-metrica.ru
   - DOMAIN-SUFFIX,yandexmetrica.com
-  - DOMAIN-SUFFIX,adashx.ut.youku.com
-  - DOMAIN-SUFFIX,e.stat.ykimg.com
-  - DOMAIN-SUFFIX,h-adashx.ut.youku.com
-  - DOMAIN-SUFFIX,lstat.youku.com
-  - DOMAIN-SUFFIX,p-log.ykimg.com
-  - DOMAIN-SUFFIX,passport-log.youku.com
-  - DOMAIN-SUFFIX,s-adashx.ut.youku.com
-  - DOMAIN-SUFFIX,stat.youku.com
-  - DOMAIN-SUFFIX,statis.api.3g.youku.com
-  - DOMAIN-SUFFIX,v6-adashx.ut.youku.com
   - DOMAIN-SUFFIX,crash2.zhihu.com
   - DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
   - DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$

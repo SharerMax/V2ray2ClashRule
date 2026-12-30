@@ -113,6 +113,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,antigravity.google.com
@@ -171,6 +172,8 @@ payload:
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,codeium.com
   - DOMAIN-SUFFIX,codeiumdata.com
   - DOMAIN-SUFFIX,windsurf.build
@@ -206,8 +209,6 @@ payload:
   - DOMAIN-SUFFIX,lovable.app
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lovableproject.com
-  - DOMAIN-SUFFIX,suno.ai
-  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,agentclientprotocol.com

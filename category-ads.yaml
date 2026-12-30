@@ -101,6 +101,7 @@ payload:
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com
+  - DOMAIN,ads-api.twitter.com
   - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,ads-gate.wildberries.ru
   - DOMAIN,ads-media.wildberries.ru
@@ -671,7 +672,6 @@ payload:
   - DOMAIN-SUFFIX,s4yxaqyq95.com
   - DOMAIN-SUFFIX,shhs-ydd8x2.yjrmss.cn
   - DOMAIN-SUFFIX,ssp.api.tappx.com
-  - DOMAIN-SUFFIX,static.hotjar.com
   - DOMAIN-SUFFIX,static.javhd.com
   - DOMAIN-SUFFIX,tm-banners.gamingadult.com
   - DOMAIN-SUFFIX,trafficfactory.biz
@@ -685,7 +685,6 @@ payload:
   - DOMAIN-SUFFIX,pbmp.ali213.net
   - DOMAIN-SUFFIX,applovin.com
   - DOMAIN-SUFFIX,applvn.com
-  - DOMAIN-SUFFIX,appsflyersdk.com
   - DOMAIN-SUFFIX,mlog.hiido.com
   - DOMAIN-SUFFIX,ylog.hiido.com
   - DOMAIN-SUFFIX,ad.hpplay.cn

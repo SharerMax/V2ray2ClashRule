@@ -105,6 +105,8 @@ payload:
   - DOMAIN-SUFFIX,oss-us-east-1.aliyuncs.com
   - DOMAIN-SUFFIX,oss-us-west-1.aliyuncs.com
   - DOMAIN-SUFFIX,registry.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,dashscope.aliyuncs.com
   - DOMAIN-SUFFIX,acjs.aliyun.com
   - DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
   - DOMAIN-SUFFIX,adash.man.aliyuncs.com

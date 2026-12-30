@@ -8,5 +8,7 @@ payload:
   - DOMAIN-SUFFIX,insights-collector.gog.com
   - DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
   - DOMAIN-SUFFIX,ads-pixiv.net
-  - DOMAIN-SUFFIX,analytics.tiktok.com
+  - DOMAIN-SUFFIX,ads-api.tiktok.com
+  - DOMAIN-SUFFIX,ads-sg.tiktok.com
+  - DOMAIN-SUFFIX,ads.tiktok.com
   - DOMAIN-SUFFIX,ads.youtube.com

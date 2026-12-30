@@ -67,6 +67,7 @@ payload:
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qianwenai.com
+  - DOMAIN-SUFFIX,qianwenaiapi.com
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
   - DOMAIN-SUFFIX,antafu.com
@@ -75,7 +76,10 @@ payload:
   - DOMAIN-SUFFIX,happyhorse.cn
   - DOMAIN-SUFFIX,happyshrimp.cn
   - DOMAIN-SUFFIX,sleeplesshorizon.cn
+  - DOMAIN-SUFFIX,modelscope.cn
+  - DOMAIN-SUFFIX,chat.baidu.com
   - DOMAIN-SUFFIX,wenxin.baidu.com
+  - DOMAIN-SUFFIX,yiyan.baidu.com
   - DOMAIN-SUFFIX,dumate.cn
   - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,miaoda.cn
@@ -91,6 +95,7 @@ payload:
   - DOMAIN-SUFFIX,moonshot.cn
   - DOMAIN-SUFFIX,xinghuo.xfyun.cn
   - DOMAIN-SUFFIX,hailuoai.com
+  - DOMAIN-SUFFIX,minimax.cn
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com
   - DOMAIN-SUFFIX,chatterfly.cn
@@ -142,3 +147,4 @@ payload:
   - DOMAIN-SUFFIX,hivoice.cn
   - DOMAIN-SUFFIX,unisound.com
   - DOMAIN-SUFFIX,yunzhisheng.cn
+  - DOMAIN-SUFFIX,siliconflow.cn

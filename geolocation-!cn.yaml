@@ -386,6 +386,7 @@ payload:
   - DOMAIN,weblive-hamivideo.cdn.hinet.net
   - DOMAIN,weblivea-hamivideo.cdn.hinet.net
   - DOMAIN,webvodad-hamivideo.cdn.hinet.net
+  - DOMAIN,d1mgq2hv32qvw2.cloudfront.net
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
   - DOMAIN,aod-ssl.itunes.apple.com
@@ -548,6 +549,7 @@ payload:
   - DOMAIN,linkedin.sc.omtrdc.net
   - DOMAIN,st-ok-pts.cdn-vk.ru
   - DOMAIN,st-ok.cdn-vk.ru
+  - DOMAIN,ads-api.twitter.com
   - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,adblogger.vk.com
   - DOMAIN,adblogger.vk.ru
@@ -876,6 +878,8 @@ payload:
   - DOMAIN,nix-community.github.io
   - DOMAIN,cdn.ampproject.org
   - DOMAIN,amp.akamaized.net
+  - DOMAIN,stats.wordpress.com
+  - DOMAIN,stats.wp.com
   - DOMAIN,3dns-1.adobe.com
   - DOMAIN,3dns-2.adobe.com
   - DOMAIN,3dns-3.adobe.com
@@ -1717,8 +1721,6 @@ payload:
   - DOMAIN,developers.facebook.com
   - DOMAIN,azure.microsoft.com
   - DOMAIN,azuremarketplace.microsoft.com
-  - DOMAIN,dc.applicationinsights.azure.com
-  - DOMAIN,live.applicationinsights.azure.com
   - DOMAIN,location.microsoft.com
   - DOMAIN,bj1.api.bing.com
   - DOMAIN,copilot-proxy.githubusercontent.com
@@ -1921,6 +1923,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,antigravity.google.com
@@ -1979,6 +1982,8 @@ payload:
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,codeium.com
   - DOMAIN-SUFFIX,codeiumdata.com
   - DOMAIN-SUFFIX,windsurf.build
@@ -2014,8 +2019,6 @@ payload:
   - DOMAIN-SUFFIX,lovable.app
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lovableproject.com
-  - DOMAIN-SUFFIX,suno.ai
-  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,agentclientprotocol.com
@@ -3719,6 +3722,7 @@ payload:
   - DOMAIN-SUFFIX,pochtabank.ru
   - DOMAIN-SUFFIX,rncb.ru
   - DOMAIN-SUFFIX,sbpvtb.ru
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vtb-direct.com
   - DOMAIN-SUFFIX,vtb-grants.fut.ru
   - DOMAIN-SUFFIX,vtb.com
@@ -8887,6 +8891,8 @@ payload:
   - DOMAIN-SUFFIX,tospotify.com
   - DOMAIN-SUFFIX,spotify.com.edgesuite.net
   - DOMAIN-SUFFIX,subscene.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,tidal.com
   - DOMAIN-SUFFIX,tidalhifi.com
   - DOMAIN-SUFFIX,wimpmusic.com
@@ -8923,6 +8929,10 @@ payload:
   - DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
   - DOMAIN-SUFFIX,tiktokv.com.edgekey.net
   - DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
+  - DOMAIN-SUFFIX,ads-api.tiktok.com
+  - DOMAIN-SUFFIX,ads-sg.tiktok.com
+  - DOMAIN-SUFFIX,ads.tiktok.com
+  - DOMAIN-SUFFIX,analytics-sg.tiktok.com
   - DOMAIN-SUFFIX,analytics.tiktok.com
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,tmdb.org
@@ -9995,7 +10005,6 @@ payload:
   - DOMAIN-SUFFIX,twitter.biz
   - DOMAIN-SUFFIX,twitter.com
   - DOMAIN-SUFFIX,twitter.jp
-  - DOMAIN-SUFFIX,twitter.map.fastly.net
   - DOMAIN-SUFFIX,twittercommunity.com
   - DOMAIN-SUFFIX,twitterflightschool.com
   - DOMAIN-SUFFIX,twitterinc.com
@@ -10007,6 +10016,7 @@ payload:
   - DOMAIN-SUFFIX,twvid.com
   - DOMAIN-SUFFIX,vine.co
   - DOMAIN-SUFFIX,x.com
+  - DOMAIN-SUFFIX,twitter.map.fastly.net
   - DOMAIN-SUFFIX,mvk.com
   - DOMAIN-SUFFIX,vk.cc
   - DOMAIN-SUFFIX,vk.com
@@ -18881,13 +18891,14 @@ payload:
   - DOMAIN-SUFFIX,ubuntuforums.org
   - DOMAIN-SUFFIX,ubuntu-touch.io
   - DOMAIN-SUFFIX,canonical.com
+  - DOMAIN-SUFFIX,azurecr.cn
   - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,docker.io
   - DOMAIN-SUFFIX,ecr.aws
   - DOMAIN-SUFFIX,gcr.io
   - DOMAIN-SUFFIX,ghcr.io
-  - DOMAIN-SUFFIX,mcr.microsoft.com
   - DOMAIN-SUFFIX,quay.io
+  - DOMAIN-SUFFIX,mcr.microsoft.com
   - DOMAIN-SUFFIX,registry.gitlab.com
   - DOMAIN-SUFFIX,registry.k8s.io
   - DOMAIN-SUFFIX,codeberg.org
@@ -19733,6 +19744,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,antigravity.google.com
@@ -25356,6 +25368,7 @@ payload:
   - DOMAIN-SUFFIX,azurecosmosdb.net
   - DOMAIN-SUFFIX,azurecr-test.cn
   - DOMAIN-SUFFIX,azurecr.cn
+  - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,azuredatabricks.net
   - DOMAIN-SUFFIX,azuredevopslaunch.com
   - DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -25398,7 +25411,7 @@ payload:
   - DOMAIN-SUFFIX,devopsms.com
   - DOMAIN-SUFFIX,gotcosmos.com
   - DOMAIN-SUFFIX,hdinsightservices.cn
-  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
+  - DOMAIN-SUFFIX,int-azure-api.net
   - DOMAIN-SUFFIX,management-azure-devices-int.net
   - DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
   - DOMAIN-SUFFIX,management-azure-devices.cn
@@ -25466,6 +25479,7 @@ payload:
   - DOMAIN-SUFFIX,azure-dns-8.cn
   - DOMAIN-SUFFIX,azure-dns-9.cn
   - DOMAIN-SUFFIX,azure-dns-10.cn
+  - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,bing
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,bing.com.cn
@@ -25939,6 +25953,7 @@ payload:
   - DOMAIN-SUFFIX,wbd.ms
   - DOMAIN-SUFFIX,what-fan.net
   - DOMAIN-SUFFIX,windows-int.net
+  - DOMAIN-SUFFIX,windows-ppe.net
   - DOMAIN-SUFFIX,windows.com
   - DOMAIN-SUFFIX,windows.net
   - DOMAIN-SUFFIX,windows.nl
@@ -26667,6 +26682,8 @@ payload:
   - DOMAIN-SUFFIX,spaceship.com
   - DOMAIN-SUFFIX,st.com
   - DOMAIN-SUFFIX,stmicroelectronics.com.cn
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,gofile.me
   - DOMAIN-SUFFIX,quickconnect.to
   - DOMAIN-SUFFIX,synology.com
