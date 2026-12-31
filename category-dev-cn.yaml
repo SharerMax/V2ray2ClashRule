@@ -92,6 +92,7 @@ payload:
   - DOMAIN-SUFFIX,gitee.io
   - DOMAIN-SUFFIX,giteeusercontent.com
   - DOMAIN-SUFFIX,moark.com
+  - DOMAIN-SUFFIX,oschina.cn
   - DOMAIN-SUFFIX,oschina.net
   - DOMAIN-SUFFIX,pgyer.com
   - DOMAIN-SUFFIX,tracup.com
