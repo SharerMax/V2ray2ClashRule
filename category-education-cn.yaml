@@ -149,8 +149,14 @@ payload:
   - DOMAIN-SUFFIX,zggqzp.com
   - DOMAIN-SUFFIX,zgjsks.com
   - DOMAIN-SUFFIX,zgsydw.com
+  - DOMAIN-SUFFIX,ezijing.com
   - DOMAIN-SUFFIX,gaodun.com
   - DOMAIN-SUFFIX,gaodunwangxiao.com
+  - DOMAIN-SUFFIX,gwy.com
+  - DOMAIN-SUFFIX,gaotu.cn
+  - DOMAIN-SUFFIX,gaotu100.com
+  - DOMAIN-SUFFIX,gsxcdn.com
+  - DOMAIN-SUFFIX,gsxtj.com
   - DOMAIN-SUFFIX,gaojidata.com
   - DOMAIN-SUFFIX,gk100.com
   - DOMAIN-SUFFIX,guojibk.com
@@ -205,6 +211,8 @@ payload:
   - DOMAIN-SUFFIX,xiyouyingyu.com
   - DOMAIN-SUFFIX,xkw.com
   - DOMAIN-SUFFIX,zxxk.com
+  - DOMAIN-SUFFIX,yangcong345.com
+  - DOMAIN-SUFFIX,yangcongxueyuan.com
   - DOMAIN-SUFFIX,yunzhuxue.com
   - DOMAIN-SUFFIX,ystbds.com
   - DOMAIN-SUFFIX,yooc.me

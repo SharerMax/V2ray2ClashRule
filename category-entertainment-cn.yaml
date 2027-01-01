@@ -295,16 +295,18 @@ payload:
   - DOMAIN-SUFFIX,heavenlywind.cc
   - DOMAIN-SUFFIX,123u.com
   - DOMAIN-SUFFIX,huanle.com
+  - DOMAIN-SUFFIX,hyhudong.com
   - DOMAIN-SUFFIX,juwan.com
   - DOMAIN-SUFFIX,ku25.com
   - DOMAIN-SUFFIX,laohu.com
   - DOMAIN-SUFFIX,wanmei.com
   - DOMAIN-SUFFIX,wmsj.cn
   - DOMAIN-SUFFIX,wmupd.com
-  - DOMAIN-SUFFIX,lezi.com
   - DOMAIN-SUFFIX,ledu.com
+  - DOMAIN-SUFFIX,lezi.com
   - DOMAIN-SUFFIX,longtugame.com
   - DOMAIN-SUFFIX,lovengame.com
+  - DOMAIN-SUFFIX,manjuu.com
   - DOMAIN-SUFFIX,morefreegame.com
   - DOMAIN-SUFFIX,nalrer.cn
   - DOMAIN-SUFFIX,tuyoo.com
@@ -946,8 +948,8 @@ payload:
   - DOMAIN-SUFFIX,qwapp.top
   - DOMAIN-SUFFIX,qwdjapp.com
   - DOMAIN-SUFFIX,yichengwlkj.com
-  - DOMAIN-SUFFIX,shengfm.cn
   - DOMAIN-SUFFIX,sfacg.com
+  - DOMAIN-SUFFIX,shengfm.cn
   - DOMAIN-SUFFIX,shuhai.com
   - DOMAIN-SUFFIX,tadu.com
   - DOMAIN-SUFFIX,vistopia.com.cn
@@ -962,6 +964,7 @@ payload:
   - DOMAIN-SUFFIX,youxibao.com
   - DOMAIN-SUFFIX,youxiniao.com
   - DOMAIN-SUFFIX,yxdown.com
+  - DOMAIN-SUFFIX,zaimanhua.com
   - DOMAIN-SUFFIX,zhanqi.tv
   - DOMAIN-SUFFIX,zhulang.com
   - DOMAIN-SUFFIX,zongheng.com

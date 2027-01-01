@@ -2041,6 +2041,7 @@ payload:
   - DOMAIN-SUFFIX,yandex-metrica.ru
   - DOMAIN-SUFFIX,yandexmetrica.com
   - DOMAIN-SUFFIX,yango-ads.com
+  - DOMAIN-SUFFIX,alfa.fp.f6.security
   - DOMAIN-SUFFIX,alfa.me
   - DOMAIN-SUFFIX,alfabank.ru
   - DOMAIN-SUFFIX,alfabank.sale
@@ -2253,6 +2254,7 @@ payload:
   - DOMAIN-SUFFIX,vtb-direct.com
   - DOMAIN-SUFFIX,vtb-grants.fut.ru
   - DOMAIN-SUFFIX,vtb.com
+  - DOMAIN-SUFFIX,vtb.fp.f6.security
   - DOMAIN-SUFFIX,vtb.ru
   - DOMAIN-SUFFIX,vtbbo.ru
   - DOMAIN-SUFFIX,vtbglobalperspectives.com
@@ -2521,6 +2523,8 @@ payload:
   - DOMAIN-SUFFIX,apptrackpets.com
   - DOMAIN-SUFFIX,bonuscake.ru
   - DOMAIN-SUFFIX,eventtrace.ru
+  - DOMAIN-SUFFIX,f6.ru
+  - DOMAIN-SUFFIX,f6.security
   - DOMAIN-SUFFIX,foto-planeta.com
   - DOMAIN-SUFFIX,litres.ru
   - DOMAIN-SUFFIX,megabitus.com
